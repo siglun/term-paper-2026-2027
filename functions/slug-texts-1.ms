@@ -18,7 +18,7 @@ copy "data/korp-supersnigel.text" thru {
 .QP
 .vs 12
 .ps 10
-Figure 2.
+Figure 3.
 The occurence of the Swedish words corresponding to killer slug and super slug respectively.
 Those words are
 .I mördarsnigel

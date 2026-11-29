@@ -24,7 +24,7 @@ arrow dashed to Der.s
 .QP
 .vs 12
 .ps 10
-Figure 1. A taxonomy of different forms of functions accoring to.
+Figure 2. A taxonomy of different forms of functions accoring to.
 .[
 Millikan  language thought 
 .]

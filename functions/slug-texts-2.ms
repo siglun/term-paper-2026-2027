@@ -29,7 +29,7 @@ copy "data/search-interest-danish-draebersnegle.tsv" thru {
 .QP
 .vs 12
 .ps 10
-Figure 3.
+Figure 4.
 
 .KE
 
@@ -62,6 +62,13 @@ copy "data/search-interest-danish-draebersnegle.tsv" thru {
      }
 }
 .G2
+
+.QP
+.vs 12
+.ps 10
+Figure 5.
+
+
 .KE
 
 .KF
@@ -93,6 +100,13 @@ copy "data/search-interest-danish-draebersnegle-normalized.tsv" thru {
      }
 }
 .G2
+.QP
+.so annual-cycle-mean-and-error.ms
+.vs 12
+.ps 10
+Figure 6.
+
+
 .KE
 .KF
 .G1
@@ -121,6 +135,11 @@ copy "data/mean-search-day-dk.tsv" thru {
      }
 }
 .G2
+.QP
+.vs 12
+.ps 10
+Figure 7.
+
 .KE
 .KF
 .G1
@@ -154,4 +173,9 @@ END
 "\s[-2]P=0.001823** (two tailed)\s[+2]" ljust at 515,190
 
 .G2
+.QP
+.vs 12
+.ps 10
+Figure 8.
+
 .KE
