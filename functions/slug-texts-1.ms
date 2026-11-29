@@ -1,11 +1,6 @@
-
-
 .ig
 "En sökning i ordforskningsplattformen Korp (Borin et al., 2025) gjordes den 26 oktober 2026 på sökfrågan [lemma = "kalla handen"] i delkorpusen Moderna tidningstexter. Sökningen resulterade i..."
 ..
-
-
-
 .KF
 .G1
 frame  invis ht 7 wid 9 left solid bot solid

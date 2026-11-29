@@ -32,7 +32,7 @@ copy "data/search-interest-danish-draebersnegle.tsv" thru {
 Figure 3.
 
 .KE
-.ig
+
 .KF
 .G1
 frame  invis ht 7 wid 9 left solid bot solid
@@ -63,7 +63,7 @@ copy "data/search-interest-danish-draebersnegle.tsv" thru {
 }
 .G2
 .KE
-.. 
+
 .KF
 .G1
 frame  invis ht 7 wid 9 left solid bot solid
