@@ -9,10 +9,10 @@ barwid=0.3
 capwid=0.15
 coord x 1990, 2030 y 0, 15
 copy "data/korp-mordersnigel.text" thru {
-	bar up $2-0.15 ht $1 wid barwid fillcolor "mistyrose1"	
+	bar up $2-0.15 ht $1 wid barwid fillcolor "white"	
 }
 copy "data/korp-supersnigel.text" thru {
-	bar up $2+0.15 ht $1 wid barwid fillcolor "lightblue"
+	bar up $2+0.15 ht $1 wid barwid fillcolor "black"
 }
 .G2
 .QP
@@ -22,9 +22,9 @@ Figure 3.
 The occurence of the Swedish words corresponding to killer slug and super slug respectively.
 Those words are
 .I mördarsnigel
-(pink) and
+(white) and
 .I supersnigel
-(blue) in 57 corpora in Korp.\**
+(black) in 57 corpora in Korp.\**
 .FS
 The searches covered 57 corpora in the collections
 \f[I]Göteborgs-Posten\f[P],

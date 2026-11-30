@@ -1,13 +1,22 @@
 .KF
 .G1
+.ps 10
 frame  invis ht 7 wid 9 left solid bot solid
 coord x 2003,2027 y 0.0,100
 label bot "Year" down 1
 label left "Search interest" left 1.2
 
-draw umeta solid color "lightblue"
-draw meta solid color "black"
-draw dmeta solid color "mistyrose1"
+# draw umeta solid color "lightblue"
+#  draw meta solid color "black"
+# draw dmeta solid color "mistyrose1"
+
+# draw umeta dotted thickness 1
+# draw meta solid 
+# draw dmeta dashed
+
+draw umeta dotted thickness 1 color "darkorange"
+draw meta dashed thickness 0.8 color "steelblue"
+draw dmeta solid thickness 0.8 color "black"
 
 copy "data/search-interest-uk-killer-slug.tsv" thru {
      if "$1" != "#" then {
@@ -35,6 +44,7 @@ Figure 4.
 
 .KF
 .G1
+.ps 10
 frame  invis ht 7 wid 9 left solid bot solid
 coord x 0,366 y 0.0,100
 label bot "Day" down 1
@@ -73,6 +83,7 @@ Figure 5.
 
 .KF
 .G1
+.ps 10
 frame  invis ht 7 wid 9 left solid bot solid
 coord x 0,366 y 0.0,1
 label bot "Day" down 1
@@ -101,23 +112,27 @@ copy "data/search-interest-danish-draebersnegle-normalized.tsv" thru {
 }
 .G2
 .QP
-.so annual-cycle-mean-and-error.ms
 .vs 12
 .ps 10
 Figure 6.
-
-
 .KE
+.so annual-cycle-mean-and-error.ms
 .KF
 .G1
+.ps 10
 frame  invis ht 7 wid 9 left solid bot solid
 coord x 2003,2027 y 100,200
 label bot "Year" down 1
 label left "Mean day of searches" left 1.2
 
-draw umeta solid color "lightblue"
-draw meta solid color "black"
-draw dmeta solid color "mistyrose1"
+# draw umeta solid color "lightblue"
+# draw meta solid color "black"
+# draw dmeta solid color "mistyrose1"
+
+draw umeta dotted thickness 1
+draw meta dashed
+draw dmeta solid
+
 
 copy "data/mean-search-day-uk.tsv" thru {
      if "$1" != "#" then {
@@ -143,6 +158,7 @@ Figure 7.
 .KE
 .KF
 .G1
+.ps 10
 frame  invis ht 7 wid 9 left solid bot solid
 size=7
 coord x 500, 700 y 140, 200

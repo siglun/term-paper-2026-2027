@@ -2,25 +2,32 @@
 .G1
 .ps 10
 size = 5.0
-frame  invis ht 9 wid 11 left invis bot invis left solid
-coord x 0,13 y -3,60
+frame  invis ht 9 wid 11  bot invis left solid
+scale_bott = -3.5
+coord x 0,13 y scale_bott,60
+
+label bot "Month" down 0.5
+label left "Search interest" left 1.2
+
 ticks bot off
 
 barwid=0.2
 capwid=0.15
 
-"Jan" at (1,-3)
-"Feb" at (2,-3)
-"Mar" at (3,-3)
-"Apr" at (4,-3)
-"May" at (5,-3)
-"Jun" at (6,-3)
-"Jul" at (7,-3)
-"Aug" at (8,-3)
-"Sep" at (9,-3)
-"Oct" at (10,-3)
-"Nov" at (11,-3)
-"Dec" at (12,-3)
+
+
+"Jan" at (1,scale_bott)
+"Feb" at (2,scale_bott)
+"Mar" at (3,scale_bott)
+"Apr" at (4,scale_bott)
+"May" at (5,scale_bott)
+"Jun" at (6,scale_bott)
+"Jul" at (7,scale_bott)
+"Aug" at (8,scale_bott)
+"Sep" at (9,scale_bott)
+"Oct" at (10,scale_bott)
+"Nov" at (11,scale_bott)
+"Dec" at (12,scale_bott)
  
 # copy until "DONE" thru {
 #           bar 1.5,$1, 1.75, $1+0.2 fill $2
@@ -82,3 +89,4 @@ copy "data/annual-cycle-se.text" thru {
 
 }
 .G2
+.KE
