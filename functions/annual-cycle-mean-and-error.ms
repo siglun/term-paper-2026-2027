@@ -89,4 +89,14 @@ copy "data/annual-cycle-se.text" thru {
 
 }
 .G2
+.QP
+.vs 12
+.ps 10
+Figure 5.
+The annyual cycle in search interest for \[oq]killer slug\[cq] (in UK),
+\[oq]dræber snegl\[cq] (in Denmark) and  \[oq]mördarsnigel\[cq] in Sweden.
+The error bars show $+- ^ 1 ^ sigma$.
+The graph is based on the data presented in Figure 4.
+I read the graph as reflecting the yearly cycle of killer slugs and gardeners.
+UK slugs wake up earlier in the year,
 .KE

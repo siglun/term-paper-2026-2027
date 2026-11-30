@@ -7,7 +7,7 @@ frame  invis ht 7 wid 9 left solid bot solid
 size=7
 barwid=0.3
 capwid=0.15
-coord x 1990, 2030 y 0, 15
+coord x 1993, 2025 y 0, 15
 copy "data/korp-mordersnigel.text" thru {
 	bar up $2-0.15 ht $1 wid barwid fillcolor "white"	
 }
@@ -24,8 +24,7 @@ Those words are
 .I mördarsnigel
 (white) and
 .I supersnigel
-(black) in 57 corpora in Korp.\**
-.FS
+(black) in 57 corpora in Korp.
 The searches covered 57 corpora in the collections
 \f[I]Göteborgs-Posten\f[P],
 \f[I]Press\f[P],
@@ -36,8 +35,8 @@ and
 \f[I]Dagens Arena\f[P].
 .[
 Borin Korp
-.]
-.br
+.]\**
+.FS
 See also https://sprakbanken.se/en/platforms/korp
 .FE
 Super snail and supersnigel were used in English and Swedish to describe  \f[I]Arion ater \[mu] vulgaris\f[P], i.e.,  the hybrid between European black slug (\f[I]Arion ater\f[P]) and Spanish or Iberian slug (\f[I]Arion vulgaris\f[P]).

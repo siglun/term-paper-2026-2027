@@ -29,7 +29,7 @@ What is a
 Who or what is the
 .I cause ?
 .IP Q3 4.5n
-In what respect is the result the
+In what respect is the resulting thing the
 .I best
 one?
 .PP
