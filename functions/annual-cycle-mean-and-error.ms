@@ -1,3 +1,6 @@
+.LP
+There is clear seasonality in the search interest.
+This can be seen in Figure 5.
 .KF
 .G1
 .ps 10

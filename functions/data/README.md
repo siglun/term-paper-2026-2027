@@ -81,6 +81,17 @@ The results are in
 * [search-interest-swedish-moerdarsnigel.tsv](search-interest-swedish-moerdarsnigel.tsv)
 * [search-interest-uk-killer-slug.tsv](search-interest-uk-killer-slug.tsv)
 
+### Annual cycle of search interest
+
+[aggregate-monthly.pl](aggregate-monthly.pl) calculates monthly mean values and standard deviations.
+
+
+```
+aggregate-monthly.pl < search-interest-danish-draebersnegle.tsv > annual-cycle-dk.text
+aggregate-monthly.pl < search-interest-swedish-moerdarsnigel.tsv > annual-cycle-se.text
+aggregate-monthly.pl < search-interest-uk-killer-slug.tsv > annual-cycle-uk.text
+```
+
 ### Normalisation within years and mean search day
 
 [normalize-within-years.pl](normalize-within-years.pl) adds a fifth

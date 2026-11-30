@@ -1,6 +1,8 @@
-.ig
-"En sökning i ordforskningsplattformen Korp (Borin et al., 2025) gjordes den 26 oktober 2026 på sökfrågan [lemma = "kalla handen"] i delkorpusen Moderna tidningstexter. Sökningen resulterade i..."
-..
+.LP
+We can follow the use of words denoting the invasive \f[I]Arion vulgaris\f[P] in different languages.
+See Figure 4 for the use of those words from 2004 to 2025.
+Searches in word research platform Korp (Borin et al., 2025) were performed on October 26 2026 \[oq]mördarsnigel\[cq] and \[oq]supersnigel\[cq].
+See Figure 3.
 .KF
 .G1
 frame  invis ht 7 wid 9 left solid bot solid
@@ -24,7 +26,7 @@ Those words are
 .I mördarsnigel
 (white) and
 .I supersnigel
-(black) in 57 corpora in Korp.
+(black) in 57 corpora in Korp.\**
 The searches covered 57 corpora in the collections
 \f[I]Göteborgs-Posten\f[P],
 \f[I]Press\f[P],
@@ -35,7 +37,7 @@ and
 \f[I]Dagens Arena\f[P].
 .[
 Borin Korp
-.]\**
+.]
 .FS
 See also https://sprakbanken.se/en/platforms/korp
 .FE

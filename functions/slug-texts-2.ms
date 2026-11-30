@@ -1,3 +1,6 @@
+.LP
+We can follow the use of words denoting the invasive \f[I]Arion vulgaris\f[P] in different languages.
+See Figure 4 for the use of those words from 2004 to 2025.
 .KF
 .G1
 .ps 10
@@ -77,7 +80,7 @@ I call it the mean day of searches, $d bar$.
 Let $I sub d$ be the search interest for a given day $d$, ($d = 1 ... 366$ allowing for leap years).
 Then the mean day of searches is
 .EQ
-d bar = { sum from i=1 to 366  i I sub i } over { sum from i=1 to 366 I sub i}
+d bar = { sum from d=1 to 366  d I sub d} over { sum from d=1 to 366 I sub d }
 .EN
 .KF
 .G1
