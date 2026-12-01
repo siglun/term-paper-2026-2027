@@ -59,6 +59,7 @@ So do scholars of many academic disciplines, including physics.
 .[
 Kodaj defense of teleological intuitions 2023
 .]
+.so proper-functions.ms
 .PP
 We are observing the world.
 Trying to understand it,
@@ -67,7 +68,7 @@ Or as Albert Camus beautifully describes it:
 .QP
 .vs 12
 .ps 10
-A world that cabn be explained evenh with bad reasons is a familiar world.
+A world that can be explained even with bad reasons is a familiar world.
 But, on the other hand,
 in a universe suddenly divested of illusions and lights,
 man feels an alien,
@@ -79,6 +80,12 @@ is properly the feeling of absurdity.
 .[
 Camus Sisyphus
 .]
+.PP
+Here we have a description of the importance of telos,
+but note that it no longer belongs to cosmos as proposed by Anaxagoras,
+nor to a objectively existing good.
+Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
+but in the end Camus lets him create meaning in this life.
 .PP
 This paper is an attempt to study the three questions,
 and in particular what kind of natural laws that can give rise to explanatory purposes.

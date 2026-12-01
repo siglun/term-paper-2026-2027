@@ -1,3 +1,4 @@
+.KF
 .PS 5c 14c
 .ps 9
 .vs 11
@@ -24,9 +25,12 @@ arrow dashed to Der.s
 .QP
 .vs 12
 .ps 10
-Figure 2. A taxonomy of different forms of functions accoring to.
+Figure 1. A taxonomy of different forms of functions accoring to.
 .[
 Millikan  language thought 
 .]
 A proper function can be either direct or derived.
+A REF is a Reproductively Established Family.
+See main text for further discussion.
 .sp
+.KE

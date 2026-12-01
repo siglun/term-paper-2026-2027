@@ -26,7 +26,7 @@ copy "another-ess-graph.pic"
 .QP
 .vs 12
 .ps 10
-Figure 1.
+Figure 2.
 An illustration of why an evolutionarily stable strategy or trait or property.
 See the main text for discussion.
 .sp
@@ -35,9 +35,6 @@ See the main text for discussion.
 .so evolutionarily-stable-strategy.ms
 .section
 .so millikan.ms
-.KF
-.so proper-functions.ms
-.KE
 .section
 .so metaphysics-ontology.ms
 .section
