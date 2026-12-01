@@ -27,9 +27,7 @@ Also, assume that point 3 below is satisfied.
 .IP 3.
 For each property in  $p = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $A$ to $B$ is done so through laws that apply to $p$ and these laws are such that they determine the direction of causality from $A$ to $B$.
 .PP
-Each slug copied the blueprint of its heart from its parents.
-The blueprint arose through the operation of natural selection.
-This is the answer of Q2.
+Slugs have two chamber hearts pumping haemolymph containing oxygene and nutrients through its body.
 For instance,
 most molluscs have a body fluid called \f[I]haemolymph\f[P].
 .[
@@ -37,8 +35,10 @@ hemolymph molluscan
 .]
 It is just as haemoglobin,
 but the iron atom in the center is replaced by copper.
-Slugs have two chamber hearts pumping haemolymph containing oxygene and nutrients through its body.
 That is, it has  circulatory systems just as we mammals.
+Each slug copied the blueprint of its heart from its parents.
+The blueprint arose through the operation of natural selection.
+This is the answer of Q2.
 .PP
 Slugs store energy as glycogen and hibernate as juveniles and sometimes as eggs.
 To survive the winter they catabolise to sugar,
