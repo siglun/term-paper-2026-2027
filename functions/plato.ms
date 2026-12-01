@@ -88,7 +88,8 @@ but note that it no longer belongs to cosmos as proposed by Anaxagoras,
 nor to a objectively existing good.
 Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
 but in the end Camus lets him create meaning in this life.
-The meaning of life is the fruit our own efforts.
+The meaning of life is the fruit our own efforts,
+but that purpose does not belong to metaphysics but to the philosophy of language  or epistemology.
 .PP
 This paper is an attempt to study the three questions,
 and in particular what kind of natural laws that can give rise to explanatory purposes.
