@@ -72,6 +72,7 @@ On the other hand, in 2018 it was a severe drought in Sweden.
 SMHI 2021
 .]
 Google Trends normalizes its curves such that the maximum of a trend is set to 100.
+.sp
 .KE
 .so annual-cycle-mean-and-error.ms
 .PP

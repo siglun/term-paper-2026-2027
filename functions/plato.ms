@@ -24,7 +24,9 @@ This might be one of the very earliest formulations of the idea that things are 
 However, this begs three questions:
 .IP Q1 4.5n
 What is a
-.I thing ?
+.I thing
+(or a
+.I device )?
 .IP Q2 4.5n
 Who or what is the
 .I cause ?
@@ -86,6 +88,7 @@ but note that it no longer belongs to cosmos as proposed by Anaxagoras,
 nor to a objectively existing good.
 Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
 but in the end Camus lets him create meaning in this life.
+The meaning of life is the fruit our own efforts.
 .PP
 This paper is an attempt to study the three questions,
 and in particular what kind of natural laws that can give rise to explanatory purposes.

@@ -7,11 +7,25 @@ Millikan 1984
 who claim that a thing has a proper function which puts it into some biological category.
 That is,
 the heart is the
-.I thing
-(Q1) that pumps blood,
-presumably in the
-.I best
-way (Q3).
+.I device
+(Q1) pumping blood.
+.PP
+Millikan adds a number of criteria.
+The first is that the device is
+.I reproduced .
+By being reproduced she means that it is copied by an offspring from,
+for instance,
+an ancestor.
+.IP 1.
+Let individual $B$ carry properties $p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ...$ etc.,
+and that it shares them with individual $A$.
+Further more assume that point 2 below is satisfied.
+.IP 2.
+The properties are shared between $A$ and $B$ because of a natural law or set of laws.
+The laws mentioned could be Mendel's laws of inheritance
+Also, assume that point 3 below is satisfied.
+.IP 3.
+For each property in  $p = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $A$ to $B$ is done so through laws that apply to $p$ and these laws are such that they determine the direction of causality from $A$ to $B$.
 .PP
 Each slug copied the blueprint of its heart from its parents.
 The blueprint arose through the operation of natural selection.
@@ -37,4 +51,9 @@ The Spanish slug \f[I]Arion vulgaris\f[P] is much less capable releasing glucose
 Slotsbo slugs 2012
 .]
 .PP
-
+The first criterion for a function is, according to,
+.[ 
+#
+Millikan 1984
+.]
+that proper functions as 
