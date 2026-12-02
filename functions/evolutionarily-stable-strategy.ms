@@ -1,6 +1,9 @@
 .LP
-Biologists often claim a trait endowing a function to an organism has been established and later maintained through Natural Selection.
-I will demonstrate this through an analysis of the concept of Evolutionarily Stable Strategies, ESS.
+Biologists often claim that traits endow functions to an organism,
+and that the traits have been established and later been maintained through Natural Selection.
+In this section I demonstrate how an Evolutionarily Stable Strategy, an ESS,
+is a sufficient condition for a function shall appear to be optimal under the given circumstances.
+First a definition:
 .QS
 .LP
 .vs 12
@@ -43,16 +46,10 @@ that gene occurs in individuals with the genotype $Aa$.\**
 .FS
 Most plants and animals are diploid,
 which means that they have two genes of the same type.
-We say that they have two possible alleles,
-we call them $A$ and $a$ respectively.
+We say that they have two possible alleles.
 .FE
-Thus, assume that the $AA$ have that specific value of $x = x *$,
-and that the reproductive rate is affected by the value of $x$
-.PP
-Now, further assume that the $A$ gene occasionally mutates $A -> a$ and that the bearers of the allele $a$ ($Aa$) have a phenotype that deviates from $x$.
-
-Also, if the frequence of the $a$ allele $q approx M / 2 N$ is small in comparison with that of the $A$ allele which is $p = 1 - q$ and that,
-according to Hardy-Weinberg law the frequencies of $AA$ is $p sup 2 approx 1$,
+The frequence of the $a$ allele $q approx M / ( 2 N + M )$ is small in comparison with that of the $A$ allele which is $p = 1 - q$.
+Given the assumptions and the Hardy-Weinberg law, the frequencies of $AA$ is $p sup 2 approx 1$,
 $Aa$ is $2 p q approx 2 q << 1$ and $aa$ is negligible $q sup 2 approx 0$.
 .PP
 Assume that the mutants with genotype ($Aa$) have a modified trait where $x = x hat + delta x$.
@@ -65,7 +62,7 @@ M sub t+1 = M sub t left ( 1 + F ( x * + delta x , N sub t , M sub t ) right )
 .EN
 .LP
 Clearly, $M sub t+1 > M sub t$ when $F ( x * + delta x , N sub t , M sub t ) > 0$.
-Given that the mutant is rare ($M sub t $ is close to zero) and $delta x$ is small we can calculate $F$ through a series expansion
+Given that the mutant is rare ($M sub t $ is close to zero) and $delta x$ is really small we can calculate $F$ through a series expansion
 .EQ I (3)
 F ( x * + delta x , N sub t , 0 ) = diff(F,x) delta x + diff2(F, x) delta x sup 2 + ...
 .EN
@@ -82,11 +79,5 @@ above
 right ""
 .EN
 are sufficient conditions for that.
-This means that $F$ is at an extreme value with respect to $x$ and because of the second derivative that value must be at a maximum.
-Hence, $x$ has the function to
-.LP
-Causation is causal dependence with transitivity.
-.[\& (
-Lewis causation
-.], p. 563)
+This means that $F$ is at an extreme value with respect to $x$ and because of the second derivative that value must be at a maximum as shown i Figure 2.
 Here we will see how evolutionary stability causes that a function is the best one.

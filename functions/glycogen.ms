@@ -1,10 +1,22 @@
-\[oq]That a heart is a heart has a something to do with with pumping blood.\[cq]
-This is is the opening line of
-.[ 
-#
+.LP
+Ruth Garrett Millikan is the pioneer in building a modern solid theory of functions.
+She thinks of functions as things that are somehow designed for a purpose.
+.QP
+.vs 12
+.ps 10
+My claim will be that it is the \[lq]proper function\[rq] of a thing that puts it in a biological category,
+and this has to do not with its powers but with its history.
+Having a proper function is a matter of having been \[lq]designed to\[rq] or of being \[lq]supposed to\[rq] (impersonal) perform a certain function.
+The task of the theory of proper functions is to define this sense of \[lq]designed to\[rq] or \[lq]supposed to\[rq] in naturalist, nonnormative, and nonmysterious terms.
+.[ (
+Millikan language thought 
+.], p. 17)
+.LP
+\[oq]That a heart is a heart has a something to do with with pumping blood.\[cq] she writes in the opening line of her book.
+.[
 Millikan 1984
-.],
-who claim that a thing has a proper function which puts it into some biological category.
+.]
+.PP
 That is,
 the heart is the
 .I device
@@ -22,7 +34,10 @@ and that it shares them with individual $A$.
 Further more assume that point 2 below is satisfied.
 .IP 2.
 The properties are shared between $A$ and $B$ because of a natural law or set of laws.
-The laws mentioned could be Mendel's laws of inheritance
+The laws mentioned could be Mendel's laws of inheritance.
+.[
+Mendel Gregor  Pflanzenhybriden
+.]
 Also, assume that point 3 below is satisfied.
 .IP 3.
 For each property in  $p = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $A$ to $B$ is done so through laws that apply to $p$ and these laws are such that they determine the direction of causality from $A$ to $B$.
@@ -46,10 +61,29 @@ The Spanish slug \f[I]Arion vulgaris\f[P] is much less capable releasing glucose
 Slotsbo slugs 2012
 .]
 .PP
-That the large red slug and the black black are one are have this hyperglycemic response to low temperatures is a direct proper function 
-The first criterion for a function is, according to,
+That the central European large red slug and the northern black are one have this hyperglycemic response to low temperatures is a direct proper function.
+The way
 .[ 
 #
 Millikan 1984
 .]
-that proper functions as 
+define functions they arise as
+.QP
+.vs 12
+.ps 10
+the sorts of purposes that we ordinarily attribute to biological devices such as hearts and inherited behaviours are direct proper functions, granted that our guesses about the evolutionary histories of these devices are correct\[em]our guesses about their \[oq]reasons for survival.\[cq]
+.LP
+However 
+.[ 
+#
+Millikan 1984
+.]
+go further:
+.QP
+.vs 12
+.ps 10
+Artifacts that have been serving certain functions known to those who reproduce them and that are reproduced on this account (e.g., houshold screwdrivers) have these functions as direct proper functions.
+Behaviours that result from training of from trial-and-error learning involving correlations of a reward with the the behaviour have as a direct proper functions to produce that reward.
+.LP
+These are one type of function,
+but they arise through different reasons.

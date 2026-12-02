@@ -33,8 +33,8 @@ See the main text for discussion.
 .KE
 .section
 .so evolutionarily-stable-strategy.ms
-.section
-.so millikan.ms
+.\" section
+.\"so millikan.ms
 .section
 .so metaphysics-ontology.ms
 .section
