@@ -38,8 +38,8 @@ See the main text for discussion.
 .section
 .so metaphysics-ontology.ms
 .section
-.so hybrid-super-slug.ms
+.so slug-super-hybrid.ms
 .section
-.so slug-texts-2.ms
+.so slug-google-trends.ms
 .section
 .so berlin.ms

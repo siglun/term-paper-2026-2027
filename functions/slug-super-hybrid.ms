@@ -1,5 +1,19 @@
 .LP
-We can follow the use of words denoting the invasive \f[I]Arion vulgaris\f[P] in different languages.
+\f[I]Arion vulgaris\f[P] was first observered in Sweden 1975,
+and is now regarded as a threat to Swedish flora and fauna.
+.[
+Risklista
+.]
+.[
+artfakta Arion vulgaris
+.]
+The names given to the species in UK English (killer slug),
+Danish (dræber snegle) and Swedish  (mördarsnigel) reflects
+.[
+Hagnell  Hybridisation
+.]
+.PP
+We can follow the use of words denoting the \f[I]Arion vulgaris\f[P] in different languages.
 See Figure 4 for the use of those words from 2004 to 2025.
 Searches in word research platform Korp (Borin et al., 2025) were performed on October 26 2026 \[oq]mördarsnigel\[cq] and \[oq]supersnigel\[cq].
 See Figure 3.
