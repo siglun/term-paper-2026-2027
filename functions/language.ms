@@ -38,7 +38,7 @@ See the main text for discussion.
 .section
 .so metaphysics-ontology.ms
 .section
-.so slug-texts-1.ms
+.so hybrid-super-slug.ms
 .section
 .so slug-texts-2.ms
 .section
