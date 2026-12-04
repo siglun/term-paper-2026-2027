@@ -37,6 +37,7 @@ See the main text for discussion.
 .\"so millikan.ms
 .section
 .so metaphysics-ontology.ms
+.so slug-super-slug.ms
 .section
 .so slug-super-hybrid.ms
 .section

@@ -8,58 +8,36 @@ Risklista
 artfakta Arion vulgaris
 .]
 The names given to the species in UK English (killer slug),
-Danish (dræber snegle) and Swedish  (mördarsnigel) reflects
+Danish (dræber snegle) and Swedish  (mördarsnigel) reflects the damage this pest is causing in people's gardens.
+The situation worsened when it was discovered that the various \f[I]Arion\f[P] actually hybridise,
+and that the hybrid \f[I]Arion ater \[mu] vulgaris\f[P] has the invasiveness as \f[I]A. vulgaris\f[P] and the winter hardyness of \f[I]A. ater\f[P].
 .[
 Hagnell  Hybridisation
 .]
+See above on how slugs store energy as glycogen which can be catabolised to sugar, glucose, which is released into its haemolymph as a cryoprotectant because of pronounced hyperglycemic response to low temperatures.
 .PP
-We can follow the use of words denoting the \f[I]Arion vulgaris\f[P] in different languages.
-See Figure 4 for the use of those words from 2004 to 2025.
-Searches in word research platform Korp (Borin et al., 2025) were performed on October 26 2026 \[oq]mördarsnigel\[cq] and \[oq]supersnigel\[cq].
-See Figure 3.
-.KF
-.G1
-frame  invis ht 7 wid 9 left solid bot solid
-size=7
-barwid=0.3
-capwid=0.15
-coord x 1993, 2025 y 0, 15
-copy "data/korp-mordersnigel.text" thru {
-	bar up $2-0.15 ht $1 wid barwid fillcolor "white"	
-}
-copy "data/korp-supersnigel.text" thru {
-	bar up $2+0.15 ht $1 wid barwid fillcolor "black"
-}
-.G2
-.QP
-.vs 12
-.ps 10
-Figure 3.
-The occurence of the Swedish words corresponding to killer slug and super slug respectively.
-Those words are
-.I mördarsnigel
-(white) and
-.I supersnigel
-(black) in 57 corpora in Korp.\**
-The searches covered 57 corpora in the collections
-\f[I]Göteborgs-Posten\f[P],
-\f[I]Press\f[P],
-\f[I]SVT nyheter\f[P],
-\f[I]Webbnyheter\f[P],
-\f[I]8 Sidor\f[P]
-and
-\f[I]Dagens Arena\f[P].
+The hybrid was referred to as a super slug (supersnigel in Swedish) by
 .[
-Borin Korp
-.]
-.FS
-See also https://sprakbanken.se/en/platforms/korp
-.FE
-Super snail and supersnigel were used in English and Swedish to describe  \f[I]Arion ater \[mu] vulgaris\f[P], i.e.,  the hybrid between European black slug (\f[I]Arion ater\f[P]) and Spanish or Iberian slug (\f[I]Arion vulgaris\f[P]).
-Information about the hybrid was first published by.
-.[ 
 #
-Proschwitz 2003
+Hagnell  Hybridisation
 .]
-.sp
-.KE
+in their original report.
+I searched  for the words \[oq]mördarsnigel\[cq] and \[oq]supersnigel\[cq] in the research platform Korp.
+.[
+Borin  2025
+.]
+The searches were done on October 26 2026.
+See Figure 3 for the use of those words from 2004 to 2025.
+.PP
+While the hybrid \f[I]Arion ater \[mu] vulgaris\f[P] is fertile and preading rapidly through the areas where it has been observed,
+for instance in Switzerland,
+.[
+invading Arion pest slugs
+.]
+the selection pressure for the phrase \f[I]super snail\f[P] seem to have been weak.
+It appears in the corpus a couple of years, but then it disappears.
+The general public did not need another term for an even more murderous slug,
+killer slug was enough.
+In particular since you have to dissect the slug under a microscope to distinguish between the varieties.
+Anyone can tell the difference between that black one native in Sweden and the murderous ones.
+Regardless of its hyperglycemic response.

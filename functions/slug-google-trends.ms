@@ -1,6 +1,3 @@
-.LP
-We can follow the use of words denoting the invasive \f[I]Arion vulgaris\f[P] in different languages.
-See Figure 4 for the use of those words from 2004 to 2025.
 .KF
 .G1
 .ps 10
@@ -74,6 +71,9 @@ SMHI 2021
 Google Trends normalizes its curves such that the maximum of a trend is set to 100.
 .sp
 .KE
+.LP
+We can follow the use of words denoting the invasive \f[I]Arion vulgaris\f[P] in different languages.
+See Figure 4 for the use of those words from 2004 to 2025.
 .so annual-cycle-mean-and-error.ms
 .PP
 It is possible to summarize the data for each year with a simple index.
