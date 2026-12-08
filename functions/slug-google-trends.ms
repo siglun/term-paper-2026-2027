@@ -34,6 +34,11 @@ label left "Mean day of searches" left 1.2
 # draw meta solid color "black"
 # draw dmeta solid color "mistyrose1"
 
+line dotted thickness 1 color "black" from 2015,125 to 2019,125 ; " UK" ljust at 2020,125 
+line solid color "black" from 2015,120 to 2019,120 ; " DK" ljust at 2020,120 
+line dashed color "black" from 2015,115 to 2019,115 ; " SE" ljust at 2020,115
+
+
 draw umeta dotted thickness 1
 draw meta dashed
 draw dmeta solid
@@ -58,7 +63,7 @@ copy "data/mean-search-day-dk.tsv" thru {
 .QP
 .vs 12
 .ps 10
-Figure 6.
+Figure 6. Mean day of searches (see Equation 5)
 
 .KE
 .KF
