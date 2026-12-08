@@ -28,6 +28,10 @@ Borin  2025
 .]
 The searches were done on October 26 2026.
 See Figure 3 for the use of those words from 2004 to 2025.
+The data used is available from this project's GitHub page.
+.[
+Lundberg Data scripts sources
+.]
 .PP
 While the hybrid \f[I]Arion ater \[mu] vulgaris\f[P] is fertile and preading rapidly through the areas where it has been observed,
 for instance in Switzerland,

@@ -9,6 +9,10 @@
 We saw above that the Spanish slug, \f[I]Arion vulgaris\f[P], had established itself in Sweden by 1975 and how it became known as mördarsnigel (killer slug) in the country during the early 1990s.
 We can follow the the gardening public's desperation when facing the invasion using Google Trends.
 See Figure 4 for the use of those words for UK, Denmark and Sweden from 2004 to 2025.
+The data collected and the scripts used for calculations is on Github.
+.[
+Lundberg scripts data sources methods
+.]
 .PP
 Figure 4 exhibits annual cycles, with peaks each summer when the gardening public is trying Google to find remedies against the pest.
 The cycle is shown in more detail in Figure 5.
@@ -22,13 +26,25 @@ Then the mean day of searches is
 .EQ C (5)
 d bar = { sum from d=1 to 366  d I sub d} over { sum from d=1 to 366 I sub d }
 .EN
+Think of the bars of Figure 5 as related to the distributions of the days the gardening public searches for killer slugs in three languages in three countries.
+Then you can think of $d bar$ as the center of gravity for such a distribution.
+Figure 6 shows how that quantity changes over time.
+Denmark and Sweden are following each other,
+because of the climates.
+UK searches peaks earlier in Figure 5, and consequently $d bar$ for each year lies below the Scandinavian.
+The $d bar$ is high for years that the slug season is late.
+.PP
+Rain favours both plants and slugs.
+In Figure 7 I plot $d bar$ against mean annual precipitation.
+There is strong correlation between the two,
+I tried correlating $d bar$ agains mean annyual temperature but there was no significance.
 .KF
 .G1
 .ps 10
 frame  invis ht 7 wid 9 left solid bot solid
 coord x 2003,2027 y 100,200
 label bot "Year" down 1
-label left "Mean day of searches" left 1.2
+label left "Mean day of searches ($d bar$)" left 1.2
 
 # draw umeta solid color "lightblue"
 # draw meta solid color "black"
@@ -63,8 +79,11 @@ copy "data/mean-search-day-dk.tsv" thru {
 .QP
 .vs 12
 .ps 10
-Figure 6. Mean day of searches (see Equation 5)
-
+Figure 6. Mean day of searches (see Equation 5).
+The two Scandinavian countries exhibits similar graphs for
+\[oq]dræbersnegl\[cq] and \[oq]mördarsnigel\[cq] (Danish and Swedish),
+whereas in the gardening people in the UK search for \[oq]killer slug\[cq] almost a month earlier.
+.sp
 .KE
 .KF
 .G1
@@ -73,8 +92,8 @@ frame  invis ht 7 wid 9 left solid bot solid
 size=7
 coord x 500, 700 y 140, 200
 
-label left "Mean day of searches" left 1.2
-label bot "Mean preciptation (mm)" down 1
+label left "Mean day of searches ($d bar$)" left 1.2
+label bot "Mean annual precipitation (mm)" down 1
 
 # Intercept	65.0941320177774
 # Slope	0.166083903863906
@@ -103,5 +122,11 @@ END
 .vs 12
 .ps 10
 Figure 7.
-
+Mean day of searches (see Equation 5),
+graphed against mean annual precipitation.
+The precipitation data was downloaded from World Bank Group's Climate Change Knowledge Portal
+.[
+climatology  Precipitation
+.]
+.sp
 .KE

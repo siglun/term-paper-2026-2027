@@ -99,3 +99,4 @@ The graph is based on the data presented in Figure 4.
 I read the graph as reflecting the yearly cycles of the vegetation,  killer slugs and the gardening public.
 UK slugs wake up earlier in the year,
 and so does the gardeners.
+.sp
