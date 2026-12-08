@@ -46,7 +46,8 @@ clean:
 language.pdf: language.ms slug-super-hybrid.ms slug-google-trends.ms berlin.ms \
 	metaphysics-ontology.ms plato.ms evolutionarily-stable-strategy.ms \
 	another-ess-graph.pic glycogen.ms proper-functions.ms \
-	annual-cycle-mean-and-error.ms ${OTHERS}  $(BIB)/bibliography.i
+	search-interest-2004-2026.ms annual-cycle-mean-and-error.ms \
+	${OTHERS}  $(BIB)/bibliography.i
 
 # Remember
 #

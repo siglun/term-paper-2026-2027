@@ -1,7 +1,3 @@
-.LP
-There is clear seasonality in the search interest.
-This can be seen in Figure 5.
-.KF
 .G1
 .ps 10
 size = 5.0
@@ -100,6 +96,6 @@ The annyual cycle in search interest for \[oq]killer slug\[cq] (in UK),
 \[oq]dræber snegl\[cq] (in Denmark) and  \[oq]mördarsnigel\[cq] in Sweden.
 The error bars show $+- ^ 1 ^ sigma$.
 The graph is based on the data presented in Figure 4.
-I read the graph as reflecting the yearly cycle of killer slugs and gardeners.
+I read the graph as reflecting the yearly cycles of the vegetation,  killer slugs and the gardening public.
 UK slugs wake up earlier in the year,
-.KE
+and so does the gardeners.

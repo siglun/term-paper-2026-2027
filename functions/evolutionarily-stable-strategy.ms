@@ -80,4 +80,6 @@ right ""
 .EN
 are sufficient conditions for that.
 This means that $F$ is at an extreme value with respect to $x$ and because of the second derivative that value must be at a maximum as shown i Figure 2.
+When  $delta x = 0$ the mutant is identical phenotypically with the wild type,
+and hence the $F ( x *, N * , 0 ) = 0$
 Here we will see how evolutionary stability causes that a function is the best one.

@@ -40,7 +40,6 @@ See the main text for discussion.
 .so slug-super-slug.ms
 .section
 .so slug-super-hybrid.ms
-.section
 .so slug-google-trends.ms
 .section
 .so berlin.ms
