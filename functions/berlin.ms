@@ -32,6 +32,8 @@ The similarity of this term with the title of a famous booklet not a coincidence
 .FE
 He continues
 .QP
+.vs 12
+.ps 10
 This socially dangerous,
 intellectually difficult,
 often agonising and thankless but always important activity is the work of philosophers,
@@ -41,9 +43,10 @@ The goal of philosophy is always the same, to assist men to understand themselve
 Berlin 1978
 .], p. 11)
 .LP
-The purpose of philosophy (an answer to question Q1) is thus to solve philosophical problems (Q3) without data or calculations.
-When doing so,
-the philosophers assist humans to understand (Q2) themselves.
+It we should map our scheme with Berlin's description of the purposes of philosophy, we see that:
+The device is the problems of philosophy (Q1),
+the cause is our need to understand ourselves (Q2) and
+the optimal philosophy is one that minimizes its internal contradictions (Q3).
 .PP
 One view on how philosophy evolves is that it does so by selection on individual problems that behave like memes sensu.
 .[ 
@@ -51,11 +54,10 @@ One view on how philosophy evolves is that it does so by selection on individual
 dawkins 1978
 .]
 Berlin would maintained that the force would still be to allow humans maximize their understanding of themselves.
-Dawkins is more of a nihilist.
-In his view of cultural evolution each meme is on its own,
+Dawkins' view of cultural evolution is that each meme is on its own,
 competing with all other ones;
 all other \f[I]problems of philosophy.\fP
-An alternative
+An alternative view is one that claims that the age of a problem plays a role:
 .QP
 .vs 12
 .ps 10
@@ -74,11 +76,10 @@ But eventually all land is exploited,
 and the ploughshare of evil must come again and again.
 .[ (
 Nietzsche Gay Science
-.], GS 8)
+.], GS 4)
 .LP
 The new ideas are aggressive,
 the old one might have mutated to become more benevolent,
 according to Nietzsche.
 I am not sure he is right,
 but who is attracted to old ideas?
-

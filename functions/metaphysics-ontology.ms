@@ -15,7 +15,7 @@ again.
 By functional she does not mean that someone should repair metaphysics but that the old quinean ontologies should be retired.
 In metaphysics entities should be studied based on their functions.
 Not their properties,
-which is actually more less the opposite of Quintes view. 
+which is actually more less the opposite of Quine's view. 
 Quine wrote
 .QP
 .vs 12
