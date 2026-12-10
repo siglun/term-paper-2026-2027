@@ -1,14 +1,84 @@
 .LP
-\[oq]What is the subject-matter of philosophy?\[cq] asks.
+\[oq]What is the subject-matter of philosophy?\[cq] asks,
 .[ 
 #
 Berlin 1978
 .]
 in an essay entitled \[oq]The purpose of philosophy\[cq]
 He concludes that philosophy has its purpose to solve problems that can be studied neither with empiricial tests, nor be found using mathematics or logic.
+.QP
+.vs 12
+.ps 10
+The perennial task of philosophers is to examine whatever seems insusceptible to the methods of the sciences or everyday observation,
+for example,
+categories,
+concepts,
+models,
+ways of thinking or acting,
+and particularly ways in which they clash with one another,
+with a view to constructing other,
+less internally contradictory and (though this can never be fully attained) less
+pervertible metaphors,
+images,
+symbols and systems of categories.
+.[ (
+Berlin 1978
+.], p. 11)
+.LP
 He does not say so explicitly,
-but throughout his text he talks about the subject-matter of a science as a corpus of problems.
-It is as if a science is moulded by what problems get addressed and eventually solved.
+but throughout his text he talks about the subject-matter of a science as a corpus of categories, concepts, models etc. Let us refer to them as \f[I]the problems of philosophy.\fP\**
+.FS
+The similarity of this term with the title of a famous booklet not a coincidence.
+.FE
+He continues
+.QP
+This socially dangerous,
+intellectually difficult,
+often agonising and thankless but always important activity is the work of philosophers,
+whether they deal with the natural sciences or moral or political or purely personal issues.
+The goal of philosophy is always the same, to assist men to understand themselves and thus operate in the open, and not wildly, in the dark.
+.[ (
+Berlin 1978
+.], p. 11)
+.LP
+The purpose of philosophy (an answer to question Q1) is thus to solve philosophical problems (Q3) without data or calculations.
+When doing so,
+the philosophers assist humans to understand (Q2) themselves.
 .PP
-The purpose of philosophy is thus to solve successful problems without data or calculations.
-I do not agree.
+One view on how philosophy evolves is that it does so by selection on individual problems that behave like memes sensu.
+.[ 
+#
+dawkins 1978
+.]
+Berlin would maintained that the force would still be to allow humans maximize their understanding of themselves.
+Dawkins is more of a nihilist.
+In his view of cultural evolution each meme is on its own,
+competing with all other ones;
+all other \f[I]problems of philosophy.\fP
+An alternative
+.QP
+.vs 12
+.ps 10
+In every teacher and preacher of what is new we encounter the same \[oq]wickedness\[cq] that makes conquerors notorious,
+even if its expression is subtler and it does not immediately set the muscles in motion,
+and therefore also does not make one that notorious.
+What is new,
+however,
+is always
+.I evil ,
+being that which wants to conquer and overthrow the old boundary markers and the old pieties;
+and only what is old is good.
+The good men are in all ages those who dig the old thoughts,
+digging deep and getting them to bear fruit\[em]the farmers of the spirit.
+But eventually all land is exploited,
+and the ploughshare of evil must come again and again.
+.[ (
+Nietzsche Gay Science
+.], GS 8)
+.LP
+The new ideas are aggressive,
+the old one might have mutated to become more benevolent,
+according to Nietzsche.
+I am not sure he is right,
+but who is attracted to old ideas?
+

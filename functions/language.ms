@@ -1,3 +1,5 @@
+.hla en
+.hpf hyphen.en
 .TL
 On the origin of functions by means of natural
 .br
