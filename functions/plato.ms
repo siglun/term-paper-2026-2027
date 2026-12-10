@@ -61,7 +61,6 @@ So do scholars of many academic disciplines, including physics.
 .[
 Kodaj defense of teleological intuitions 2023
 .]
-.so proper-functions.ms
 .PP
 We are observing the world.
 Trying to understand it,

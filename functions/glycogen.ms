@@ -49,6 +49,7 @@ but the iron atom in the center is replaced by copper.
 hemolymph molluscan
 .]
 That is, it has  circulatory systems just as we mammals.
+.so proper-functions.ms
 .PP
 Slugs store energy as glycogen and hibernate as juveniles and sometimes as eggs.
 To survive the winter they catabolise to sugar,
