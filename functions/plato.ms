@@ -62,33 +62,11 @@ So do scholars of many academic disciplines, including physics.
 Kodaj defense of teleological intuitions 2023
 .]
 .PP
-We are observing the world.
-Trying to understand it,
-and what we perceive affects our wellbeing.
-Or as Albert Camus beautifully describes it:
-.QP
-.vs 12
-.ps 10
-A world that can be explained even with bad reasons is a familiar world.
-But, on the other hand,
-in a universe suddenly divested of illusions and lights,
-man feels an alien,
-a stranger.
-His exile is without remedy since he is deprived of the memory of a lost home or the hope of a promised land.
-This divorce between man and his life,
-the actor and hissetting,
-is properly the feeling of absurdity.
-.[
-Camus Sisyphus
-.]
-.PP
-Here we have a description of the importance of telos,
-but note that it no longer belongs to cosmos as proposed by Anaxagoras,
-nor to a objectively existing good.
-Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
-but in the end Camus lets him create meaning in this life.
-The meaning of life is the fruit our own efforts,
-but that purpose does not belong to metaphysics but to the philosophy of language  or epistemology.
-.PP
 This paper is an attempt to study the three questions,
 and in particular what kind of natural laws that can give rise to explanatory purposes.
+First I write about proper functions and how they relate to biology.
+Then I formally show that evolutionary stability is a sufficient condition for a function being the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
+I also briefly mention other mechanisms that can yield similar results.
+.PP
+I then present a worked example of how biological processes in nature create changes in human language.
+Finally I offer some speculation on how philosophy itself can possibly evolve through natural selection.

@@ -88,3 +88,37 @@ Behaviours that result from training of from trial-and-error learning involving 
 .LP
 These are one type of function,
 but they arise through different reasons.
+.PP
+Apart from functions and purposes appearing in natural processes,
+we frequently use the term form describing emotions like the lack of
+.I purpose
+or
+.I meaning .
+We observe the world.
+Try to understand it,
+and what we perceive affects our wellbeing.
+Or as Albert Camus beautifully describes it:
+.QP
+.vs 12
+.ps 10
+A world that can be explained even with bad reasons is a familiar world.
+But, on the other hand,
+in a universe suddenly divested of illusions and lights,
+man feels an alien,
+a stranger.
+His exile is without remedy since he is deprived of the memory of a lost home or the hope of a promised land.
+This divorce between man and his life,
+the actor and hissetting,
+is properly the feeling of absurdity.
+.[
+Camus Sisyphus
+.]
+.LP
+We need explanations
+Here we have a description of the importance of telos,
+but it no longer belongs to cosmos as proposed by Anaxagoras,
+nor to a objectively existing good.
+Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
+but in the end Camus lets him create meaning in this life.
+The meaning of life is the fruit our own efforts,
+but that purpose does not belong to metaphysics but to the philosophy of language  or epistemology.
