@@ -89,11 +89,40 @@ Behaviours that result from training of from trial-and-error learning involving 
 These are one type of function,
 but they arise through different reasons.
 .PP
+Trial and error is an individual process,
+something we are engaged in throughout our lives from birth to death.
+It is one aspect of your continuous stream of perceptions and perhaps even consciousness.
+One theory that addresses this is the socalled free-energy principle,
+proposed by among others
+.[
+#
+friston 2009
+.]
+and colleagues.
+In brief it builds upon the obvious fact that each living being can be in a finite set states which includes that our body temperatures are close to 37\[de]C and that fishes occur in water.
+If we stay in that set we are typically subject to very few surprises.
+Through the perception stream, a being forms a set of beliefs about the world, a model of the reality.
+The beliefs are used to settle on which actions it can perform in any given time.
+The theory claims the is arrived at through an optimisation process where the free-energy is minimized.
+.QP
+.vs 12
+.ps 10
+We have inherited via evolution a free energy minimizing basin model selection process which can be read as natural selection or the other way around.
+You can read natural selection as nature's way of doing basin model selection.\**
+.FS
+At 1:20:05 in the video by.
+.[ 
+#
+Solms Friston 2026
+.]
+.FE
+.LP
 Apart from functions and purposes appearing in natural processes,
 we frequently use the term form describing emotions like the lack of
 .I purpose
 or
 .I meaning .
+.PP
 We observe the world.
 Try to understand it,
 and what we perceive affects our wellbeing.

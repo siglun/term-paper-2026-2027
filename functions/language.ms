@@ -33,11 +33,9 @@ An illustration of why an evolutionarily stable strategy or trait or property.
 See the main text for discussion.
 .sp
 .KE
-.bp
 .section
 .so evolutionarily-stable-strategy.ms
-.\" section
-.\"so millikan.ms
+.bp
 .section
 .so metaphysics-ontology.ms
 .so slug-super-slug.ms
