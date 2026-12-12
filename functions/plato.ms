@@ -1,6 +1,5 @@
 .LP
-According to Plato, Anaxagoras was one of the first to propose that whatever there is,
-is because that this is the best way.
+According to Plato, Anaxagoras proposed that Nous was the mechanism that bring order in Cosmos.
 In
 .I Phaedo
 Plato lets Socrates tell a story
@@ -21,7 +20,7 @@ Plato Phaedo Cooper
 .], Phaedo 97b\[en]c)
 .LP
 This might be one of the very earliest formulations of the idea that things are arranged the way they are because they are due to processes leading to predictable outcomes that are the \f[I]best\f[P] results.
-However, this begs three questions:
+However, this raises three questions:
 .IP Q1 4.5n
 What is a
 .I thing
@@ -38,19 +37,25 @@ one?
 The three questions are seeking answers for what entity there is (Q1) which is affected by a specific cause (Q2)  making the entity optimal or making it performing some function that lead to a good result.
 One set such answers could be: A variable (Q1), some natural law determining its development (Q2) and a steady-state or an equilibrium condition (Q3) leading to a seemingly purposeful result.
 .PP
-From Plato's description it is clear that Anaxagoras describes the Mind, the
-.I Nous,
-as the principle that bring order to the cosmic chaos.
-That is, the cause.
-Hence, the thing seems to be cosmos.
-Socrates,
-on the other hand,
-somehow thinks that the good has an existence of its own and that it is the good rather than Nous that makes things best.
+In the
+.I Phaedo
+Socrates recounts how he was delighted to hear that Anaxagoras made Mind,
+.I nous ,
+the cause that sets all things in order.
 .[ (
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]99d)
+If Mind orders everything, Socrates reasoned, it must arrange each thing as
+it is best, so that to explain why something is as it is would be to show
+why it is best that it should be so.
+His disappointment came when he read the book:
+Anaxagoras made no use of Mind, but explained things by air, aether and water.
+That, Socrates says, is like explaining why he sits in prison by his bones and
+sinews rather than by his judgement that it was best to stay.
+The tension between teleological and mechanical explanation that surfaces here
+has been present in Western philosophy ever since.
 .PP
-Such teleological explanations seem natural to us humans.
+Teleological explanation seems natural to us humans.
 We do search for purpose.
 Teleology suits our need for distinguishing between animals whose purpose is to be eaten from animals that might eat us.
 Even young children accept teleology.
@@ -62,11 +67,11 @@ So do scholars of many academic disciplines, including physics.
 Kodaj defense of teleological intuitions 2023
 .]
 .PP
-This paper is an attempt to study the three questions,
+This essay is an attempt to study the three questions,
 and in particular what kind of natural laws that can give rise to explanatory purposes.
 First I write about proper functions and how they relate to biology.
-Then I formally show that evolutionary stability is a sufficient condition for a function being the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
+Then I formally show that evolutionary stability is a sufficient condition for a function being locally the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
 I also briefly mention other mechanisms that can yield similar results.
 .PP
 I then present a worked example of how biological processes in nature create changes in human language.
-Finally I offer some speculation on how philosophy itself can possibly evolve through natural selection.
+Finally I offer some speculation on how philosophy itself can possibly evolve through selection processes.

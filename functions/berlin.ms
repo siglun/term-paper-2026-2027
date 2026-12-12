@@ -4,7 +4,7 @@
 #
 Berlin 1978
 .]
-in an essay entitled \[oq]The purpose of philosophy\[cq]
+in an essay entitled \[oq]The purpose of philosophy\[cq].
 He concludes that philosophy has its purpose to solve problems that can be studied neither with empiricial tests, nor be found using mathematics or logic.
 .QP
 .vs 12
@@ -44,7 +44,7 @@ Berlin 1978
 .], p. 11)
 .LP
 It we should map our scheme with Berlin's description of the purposes of philosophy, we see that:
-The device is the problems of philosophy (Q1),
+The of philosophy are the devices (Q1),
 the cause is our need to understand ourselves (Q2) and
 the optimal philosophy is one that minimizes its internal contradictions (Q3).
 .PP
@@ -53,11 +53,11 @@ One view on how philosophy evolves is that it does so by selection on individual
 #
 dawkins 1978
 .]
-Berlin would maintained that the force would still be to allow humans maximize their understanding of themselves.
+Berlin would maintain that the force would still be to allow humans maximize their understanding of themselves.
 Dawkins' view of cultural evolution is that each meme is on its own,
 competing with all other ones;
 all other \f[I]problems of philosophy.\fP
-An alternative view is one that claims that the age of a problem plays a role:
+Nietsche offers an alternative view claiming that the age of a problem plays a role:
 .QP
 .vs 12
 .ps 10
