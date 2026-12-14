@@ -36,6 +36,7 @@ one?
 .PP
 The three questions are seeking answers for what entity there is (Q1) which is affected by a specific cause (Q2)  making the entity optimal or making it performing some function that lead to a good result.
 One set such answers could be: A variable (Q1), some natural law determining its development (Q2) and a steady-state or an equilibrium condition (Q3) leading to a seemingly purposeful result.
+I will over and over again refer back to Q1, Q2 and Q3 in the text when applicable.
 .PP
 In the
 .I Phaedo

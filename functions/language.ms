@@ -35,7 +35,6 @@ See the main text for discussion.
 .KE
 .section
 .so evolutionarily-stable-strategy.ms
-.bp
 .section
 .so metaphysics-ontology.ms
 .so slug-super-slug.ms

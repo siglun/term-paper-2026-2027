@@ -24,7 +24,7 @@ even when they occur in hardly detectable numbers.
 In terms of dynamical systems,
 the ESS is an equlibrium state which is not invasible or susceptibility to evolutionary change.
 Dynamical systems theory meets modality and possibilities and necessities.
-.LP
+.PP
 The analysis below is inspired by.
 .[ 
 #

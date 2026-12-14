@@ -92,7 +92,7 @@ That is, it has  circulatory systems just as we mammals.
 .so proper-functions.ms
 .PP
 Slugs store energy as glycogen and hibernate as juveniles and sometimes as eggs.
-To survive the winter they catabolise to sugar,
+To survive the winter (Q2) they catabolise to sugar (Q1),
 glucose, which is released into its haemolymph as a cryoprotectant.
 This is similar to have antifreeze in the coolant of a car.
 The large red slug (\f[I]Arion rufus\f[P]) and the black slug (\f[I]Arion ater\f[P]) occur in Central and Northern Europe, respectively.
