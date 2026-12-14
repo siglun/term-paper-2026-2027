@@ -29,24 +29,64 @@ By being reproduced she means that it is copied by an offspring from,
 for instance,
 an ancestor.
 .IP 1.
-Assume $B$ carries properties $p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ...$ etc.,
-and that it shares them with individual $A$.
+Assume $x$ carries a set of properties $P = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... )$ etc.,
+and that it shares them with individual $y$.
 Furthermore assume that point 2 below is satisfied.
 .IP 2.
-The properties are shared between $A$ and $B$ because of a natural law or set of laws.
+The properties are shared between $x$ and $y$ because of a natural law or set of laws.
 The laws mentioned could be Mendel's laws of inheritance.
 .[
 Mendel Gregor  Pflanzenhybriden
 .]
 Also, assume that point 3 below is satisfied.
 .IP 3.
-For each property in  $p = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $A$ to $B$ is done so through laws that apply to $p$ and these laws are such that they determine the direction of causality from $A$ to $B$.
+For each property in  $P = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $x$ to $y$ is done so through laws that apply to $P$ and these laws are such that they determine the direction of causality from $x$ to $y$.
+.LP
+Given this setup she gives a definition of what constitutes direct proper functions, and what are they supposed to explain:
+.QP
+.vs 12
+.ps 10
+A function $F$ is a direct proper function of $x$ if $x$ exists having a character $C$ because by having $C$ it can perform $F$.
+.LP
+I believe this We can be formalized. We introduce the operator
+.I explains ,
+$phi expl psi$ means that given that the fact that $phi$ 
+.I explains
+why $psi$.
+We also need the
+.I "ancestor of"
+relation $A(x,y)$ which means that individual $y$ belongs to the same reproductively established family as $x$.
+Thus $F$ is a direct proper function of $x$
+.IP 1.
+if $x$ has property $C$, and
+.IP 2.
+if there exists $y$ which is an ancestor of $x$, and
+.IP 3.
+$y$ has property $C$. This fact explains why $y$ has function $F$.
+.IP 4.
+Points 2 and 3 together explains why $x$ has $C$.
+.LP
+Or as a formula:
+$F$ is a proper function of $x$ if
+.EQ
+C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
+.EN
+.LP
+Millikan notes that this very close to saying that $x$ exists in order to perform $F$.
+However, she use \[oq]because\[cq] more or less as meaning \[oq]explains\[cq]: 
+.QP
+.vs 12
+.ps 10
+First interpret \[oq]because by having $C$ it can perform $F$\[cq] to mean \[oq]because there were things that performed $F$ in the past due to having $C$.\[cq]
+But how could it be because $F$ was performed in the past by $C$ as opposed to, merely, because $F$ was performed in the past by something or other, that $x$ was produced?
+Consider a motor idling.
+A cyclical process is involved here.
 .LP
 Slugs (like most other molluscs) have two chamber hearts pumping body fluid called \f[I]haemolymph\f[P].
 This liquid is just like blood, but haemoglobin is replaced by haemocyanin,
 where the  iron atom in the center is replaced by copper.
 .[
-hemolymph molluscan
+hemolymph mollusca
 .]
 That is, it has  circulatory systems just as we mammals.
 .so proper-functions.ms

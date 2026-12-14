@@ -31,6 +31,12 @@ Millikan  language thought
 .]
 A proper function can be either direct or derived.
 A REF is a Reproductively Established Family.
-See main text for further discussion.
+Direct Proper Functions are those where the property is inherited from an ancestor.
+(i) An invariant proper function is the basic mechanism performed; if a chameleon changes colour in response to background colour, the function to protect from predation is the invariant function.
+(ii) A relational function is one which is performed in relation to something else, for example an environmental condition.
+Eg. a chameleon changes its skin colour to green because it is on a green background.
+(iii) Stabilising (or standardising) functions are those that when used or performed they help to preserve the corresponding character.
+(iv) A derived proper function is a response provided by an legacy properties to a novel sitution,
+such as our biology copes with mobile phones
 .sp
 .KE
