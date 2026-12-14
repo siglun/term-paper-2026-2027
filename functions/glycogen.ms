@@ -103,6 +103,7 @@ Slotsbo slugs 2012
 .]
 .PP
 That the central European large red slug and the northern black are one have this hyperglycemic response to low temperatures is a direct proper function.
+The fact that the hyperglycemic occurs as a response to a decrease in temperature makes it a relational proper function (Figure 1).
 The way
 .[ 
 #
@@ -128,6 +129,7 @@ Behaviours that result from training of from trial-and-error learning involving 
 .LP
 These are one type of function,
 but they arise through different reasons.
+Our responses to artifacts are derived proper functions (Figure 1).
 .PP
 Trial and error is an individual process,
 something we are engaged in throughout our lives from birth to death.
