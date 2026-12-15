@@ -66,7 +66,7 @@ Given that the mutant is rare ($M sub t $ is close to zero) and $delta x$ is rea
 .EQ I (3)
 R ( x * + delta x , N sub t , 0 ) = R (x * , N * , 0  ) + diff(R,x) delta x + 1 over 2 diff2(R, x) delta x sup 2 + ...
 .EN
-So, since the population is stable and the mutant unable to invade,
+So, when the wild type population is stable and the is mutant unable to invade this lead to,
 .EQ I (4)
 left {
 lpile {
@@ -78,8 +78,8 @@ above
 }
 right ""
 .EN
-are sufficient conditions for that.
-This means that $R$ is at an extreme value with respect to $x$ and because of the second derivative that value must be at a maximum as shown i Figure 2.
+Equation (4) are necessary and sufficient conditions for that
+$R$ is at an extreme value with respect to $x = x *$ and because of the second derivative that value must be at a maximum as shown in Figure 2.
 When  $delta x = 0$ the mutant is identical phenotypically with the wild type,
-and $R ( x *, N * , 0 ) = 0$
-Here we will see how evolutionary stability causes that a function is locally the best one.
+and $R ( x *, N * , 0 ) = 0$.
+Hence we will see how evolutionary stability causes that a function is locally the best one.

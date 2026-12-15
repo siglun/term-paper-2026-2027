@@ -19,21 +19,6 @@ the directing Mind would direct everything and arrange each thing in the way tha
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]c)
 .LP
-This might be one of the very earliest formulations of the idea that things are arranged the way they are because they are due to processes leading to predictable outcomes that are the \f[I]best\f[P] results.
-However, this raises three questions:
-.IP Q1 4.5n
-What is a
-.I thing
-(or a
-.I device )?
-.IP Q2 4.5n
-Who or what is the
-.I cause ?
-.IP Q3 4.5n
-In what respect is the resulting thing the
-.I best
-one?
-.PP
 In the
 .I Phaedo
 Socrates recounts how he was delighted to hear that Anaxagoras made Mind,
@@ -52,9 +37,20 @@ sinews rather than by his judgement that it was best to stay.
 The tension between teleological and mechanical explanation that surfaces here
 has been present in Western philosophy ever since.
 .PP
-The three questions are seeking answers for what entity there is (Q1) which is affected by a specific cause (Q2)  making the entity optimal or making it performing some function that lead to a good result.
-One set such answers could be: A variable (Q1), some natural law determining its development (Q2) and a steady-state or an equilibrium condition (Q3) leading to a seemingly purposeful result.
-I will over and over again refer back to Q1, Q2 and Q3 in the text when applicable.
+This might be one of the very earliest formulations of the idea that things are arranged the way they are because they are due to processes leading to predictable outcomes that are the \f[I]best\f[P] results.
+However, this raises three questions:
+.IP Q1 4.5n
+What is a
+.I thing
+(or a
+.I device )?
+.IP Q2 4.5n
+Who or what is the
+.I cause ?
+.IP Q3 4.5n
+In what respect is the resulting thing the
+.I best
+one?
 .PP
 Teleological explanation seems natural to us humans.
 We do search for purpose.
