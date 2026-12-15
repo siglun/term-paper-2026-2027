@@ -12,34 +12,32 @@ The task of the theory of proper functions is to define this sense of \[lq]desig
 Millikan language thought 
 .], p. 17)
 .LP
-\[oq]That a heart is a heart has a something to do with with pumping blood.\[cq] she writes in the opening line of her book.
+\[oq]That a heart is a heart has certainly something to do with with pumping blood.\[cq] she writes in the opening line of her book.
 .[ (
 Millikan 1984
 .], p. 17)
-.PP
 That is,
 the heart is the
 .I device
 (Q1) pumping blood.
-.PP
 Millikan adds a number of criteria.
 The first is that the device is
 .I reproduced .
 By being reproduced she means that it is copied by an offspring from,
 for instance,
 an ancestor.
-.IP 1.
+.IP a.
 Assume $x$ carries a set of properties $P = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... )$ etc.,
 and that it shares them with individual $y$.
-Furthermore assume that point 2 below is satisfied.
-.IP 2.
+Furthermore assume that point b. below is satisfied.
+.IP b.
 The properties are shared between $x$ and $y$ because of a natural law or set of laws.
 The laws mentioned could be Mendel's laws of inheritance.
 .[
 Mendel Gregor  Pflanzenhybriden
 .]
-Also, assume that point 3 below is satisfied.
-.IP 3.
+Also, assume that point c. below is satisfied.
+.IP c.
 For each property in  $P = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $x$ to $y$ is done so through laws that apply to $P$ and these laws are such that they determine the direction of causality from $x$ to $y$.
 .LP
 Given this setup she gives a definition of what constitutes direct proper functions, and what are they supposed to explain:
@@ -48,7 +46,7 @@ Given this setup she gives a definition of what constitutes direct proper functi
 .ps 10
 A function $F$ is a direct proper function of $x$ if $x$ exists having a character $C$ because by having $C$ it can perform $F$.
 .LP
-I believe this We can be formalized. We introduce the operator
+I believe this can be formalized. We introduce the operator
 .I explains ,
 $phi expl psi$ means that given that the fact that $phi$ 
 .I explains
@@ -69,8 +67,8 @@ Points 2 and 3 together explains why $x$ has $C$.
 .LP
 Or as a formula:
 $F$ is a proper function ($PF$) of $x$ if
-.EQ
-PF(F,x) \[hA] C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
+.EQ C (PF)
+PF(F,x) ^ \[hA] ^ C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
 .EN
 .LP
 Millikan notes that this very close to saying that $x$ exists in order to perform $F$.
@@ -80,22 +78,29 @@ However, she use \[oq]because\[cq] more or less as meaning \[oq]explains\[cq]:
 .ps 10
 First interpret \[oq]because by having $C$ it can perform $F$\[cq] to mean \[oq]because there were things that performed $F$ in the past due to having $C$.\[cq]
 But how could it be because $F$ was performed in the past by $C$ as opposed to, merely, because $F$ was performed in the past by something or other, that $x$ was produced?
-Consider a motor idling.
+[...]
 A cyclical process is involved here.
 .LP
-Slugs (like most other molluscs) have two chamber hearts pumping body fluid called \f[I]haemolymph\f[P].
+That cyclical process can be seen in Equation (PF).
+$x$ performs function $F$ because its descendant
+.I y 's
+property $C$ explains its performance of $F$ which together with $A(x,y)$ explains why $x$ has the same property.
+.PP
+Slugs (like most other molluscs) have two chamber hearts pumping a body fluid called \f[I]haemolymph\f[P].
 This liquid is just like blood, but haemoglobin is replaced by haemocyanin,
 where the  iron atom in the center is replaced by copper.
 .[
 hemolymph mollusca
 .]
+.PP
 That is, molluscs have circulatory systems,
-but open ones (the haemolymph is pumped through the body tissues) as opposed to the closed systems we mammals have (the blood is pumped through vessels and capillaries).
-Pumping blood is an
+but they are open ones (the haemolymph is pumped through the body tissues) as opposed to the closed systems we mammals have (the blood is pumped through vessels and capillaries).
+Pumping a liquid through the body is an
 .I "invariant proper function"
-of the heart while having haemoglobin or haemocyanin are two
+of the heart, while having haemoglobin or haemocyanin are two
 \f[I]relative proper functions\f[P] (Figure 1).
-The circulatory system is an invariant and open and closed ones are again two relative ones.
+The circulatory system is an invariant function,
+whereas open and closed ones are again two relative functions.
 .so proper-functions.ms
 .PP
 Slugs store energy as glycogen and hibernate as juveniles and sometimes as eggs.
@@ -137,10 +142,6 @@ Behaviours that result from training of from trial-and-error learning involving 
 Millikan 1984
 .], p. 28)
 .LP
-These are one type of function,
-but they arise through different reasons.
-Our responses to artifacts are derived proper functions (Figure 1).
-.PP
 Trial and error is an individual process,
 something we are engaged in throughout our lives from birth to death.
 It is one aspect of your continuous stream of perceptions and perhaps even consciousness.

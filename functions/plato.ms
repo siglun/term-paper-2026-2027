@@ -34,10 +34,6 @@ In what respect is the resulting thing the
 .I best
 one?
 .PP
-The three questions are seeking answers for what entity there is (Q1) which is affected by a specific cause (Q2)  making the entity optimal or making it performing some function that lead to a good result.
-One set such answers could be: A variable (Q1), some natural law determining its development (Q2) and a steady-state or an equilibrium condition (Q3) leading to a seemingly purposeful result.
-I will over and over again refer back to Q1, Q2 and Q3 in the text when applicable.
-.PP
 In the
 .I Phaedo
 Socrates recounts how he was delighted to hear that Anaxagoras made Mind,
@@ -55,6 +51,10 @@ That, Socrates says, is like explaining why he sits in prison by his bones and
 sinews rather than by his judgement that it was best to stay.
 The tension between teleological and mechanical explanation that surfaces here
 has been present in Western philosophy ever since.
+.PP
+The three questions are seeking answers for what entity there is (Q1) which is affected by a specific cause (Q2)  making the entity optimal or making it performing some function that lead to a good result.
+One set such answers could be: A variable (Q1), some natural law determining its development (Q2) and a steady-state or an equilibrium condition (Q3) leading to a seemingly purposeful result.
+I will over and over again refer back to Q1, Q2 and Q3 in the text when applicable.
 .PP
 Teleological explanation seems natural to us humans.
 We do search for purpose.
