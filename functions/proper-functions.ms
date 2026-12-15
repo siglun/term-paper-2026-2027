@@ -40,7 +40,9 @@ A REF is a Reproductively Established Family.
 (iii) A relational function is one which is performed in relation to something else, for example an environmental condition.
 Eg. a chameleon changes its skin colour to green because it is on a green background.
 .br
-(v) Stabilising (or standardising) functions are those that when used or performed they help to preserve the corresponding character.
+(iv) Stabilising (or standardising) functions are those that when used or performed they help to preserve the corresponding character.
+.br
+(v) Adapted proper function
 .br
 (vi) A derived proper function is a response provided by an legacy properties to a novel sitution,
 such as our biology copes with mobile phones

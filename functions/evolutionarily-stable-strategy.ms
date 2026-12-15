@@ -33,9 +33,9 @@ Reed Stenseth
 Assume that we have a population with a trait $T$ which corresponds to a function $x$.
 Let the trait $T$ be evolutionarily stable when the function assumes the value $x = x *$.
 .PP
-This population grows according to some law $F$ such that its population changes from $N sub t$ one year to $N sub t+1$ the year after.
+This population grows according to some law $R$ such that its population changes from $N sub t$ one year to $N sub t+1$ the year after.
 .EQ I (1)
-N sub t+1 = N sub t left ( 1 + F( x , N sub t ) right )
+N sub t+1 = N sub t left ( 1 + R( x , N sub t ) right )
 .EN
 Further,
 let $AA$ the be dominating genotype in the population,
@@ -48,38 +48,38 @@ Most plants and animals are diploid,
 which means that they have two genes of the same type.
 We say that they have two possible alleles.
 .FE
-The frequence of the $a$ allele $q approx M / ( 2 N + M )$ is small in comparison with that of the $A$ allele which is $p = 1 - q$.
+The frequence of the $a$ allele $q approx M / ( 2 N + 2 M )$ is small in comparison with that of the $A$ allele which is $p = 1 - q$.
 Given the assumptions and the Hardy-Weinberg law, the frequencies of $AA$ is $p sup 2 approx 1$,
 $Aa$ is $2 p q approx 2 q << 1$ and $aa$ is negligible $q sup 2 approx 0$.
 .PP
-Assume that the mutants with genotype ($Aa$) have a modified trait where $x = x hat + delta x$.
+Assume that the mutants with genotype ($Aa$) have a modified trait where $x = x * + delta x$.
 Let the number of wild type individuals ($AA$) be $N sub t$ and mutants ($Aa$) $M sub t$.
 .EQ I (2a)
-N sub t+1 = N sub t left ( 1 + F ( x * , N sub t , M sub t ) right )
+N sub t+1 = N sub t left ( 1 + R ( x * , N sub t , M sub t ) right )
 .EN
 .EQ I (2b)
-M sub t+1 = M sub t left ( 1 + F ( x * + delta x , N sub t , M sub t ) right )
+M sub t+1 = M sub t left ( 1 + R ( x * + delta x , N sub t , M sub t ) right )
 .EN
 .LP
-Clearly, $M sub t+1 > M sub t$ when $F ( x * + delta x , N sub t , M sub t ) > 0$.
-Given that the mutant is rare ($M sub t $ is close to zero) and $delta x$ is really small we can calculate $F$ through a series expansion
+Clearly, $M sub t+1 > M sub t$ when $R ( x * + delta x , N sub t , M sub t ) > 0$.
+Given that the mutant is rare ($M sub t $ is close to zero) and $delta x$ is really small we can calculate $R$ through a series expansion
 .EQ I (3)
-F ( x * + delta x , N sub t , 0 ) = diff(F,x) delta x + diff2(F, x) delta x sup 2 + ...
+R ( x * + delta x , N sub t , 0 ) = R (x * , N * , 0  ) + diff(R,x) delta x + 1 over 2 diff2(R, x) delta x sup 2 + ...
 .EN
 So, since the population is stable and the mutant unable to invade,
 .EQ I (4)
 left {
 lpile {
-{diff(F,x) = 0 }
-above 
-{ "  " }
+{  R (x * , N * , 0  ) = 0 }
 above
-{ diff2(F, x) < 0 }
+{diff(R,x) = 0 }
+above
+{ diff2(R, x) < 0 }
 }
 right ""
 .EN
 are sufficient conditions for that.
-This means that $F$ is at an extreme value with respect to $x$ and because of the second derivative that value must be at a maximum as shown i Figure 2.
+This means that $R$ is at an extreme value with respect to $x$ and because of the second derivative that value must be at a maximum as shown i Figure 2.
 When  $delta x = 0$ the mutant is identical phenotypically with the wild type,
-and hence the $F ( x *, N * , 0 ) = 0$
+and $R ( x *, N * , 0 ) = 0$
 Here we will see how evolutionary stability causes that a function is locally the best one.

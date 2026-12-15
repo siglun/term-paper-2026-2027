@@ -13,9 +13,9 @@ Millikan language thought
 .], p. 17)
 .LP
 \[oq]That a heart is a heart has a something to do with with pumping blood.\[cq] she writes in the opening line of her book.
-.[
+.[ (
 Millikan 1984
-.]
+.], p. 17)
 .PP
 That is,
 the heart is the
@@ -55,21 +55,22 @@ $phi expl psi$ means that given that the fact that $phi$
 why $psi$.
 We also need the
 .I "ancestor of"
-relation $A(x,y)$ which means that individual $y$ belongs to the same reproductively established family as $x$.
+relation $A(x,y)$ which means that individual $y$ is the ancestor of $x$.
 Thus $F$ is a direct proper function of $x$
 .IP 1.
 if $x$ has property $C$, and
 .IP 2.
 if there exists $y$ which is an ancestor of $x$, and
 .IP 3.
-$y$ has property $C$. This fact explains why $y$ has function $F$.
+$y$ has property $C$.
+This fact explains why $y$ performs function $F$.
 .IP 4.
 Points 2 and 3 together explains why $x$ has $C$.
 .LP
 Or as a formula:
-$F$ is a proper function of $x$ if
+$F$ is a proper function ($PF$) of $x$ if
 .EQ
-C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
+PF(F,x) \[hA] C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
 .EN
 .LP
 Millikan notes that this very close to saying that $x$ exists in order to perform $F$.
@@ -88,11 +89,17 @@ where the  iron atom in the center is replaced by copper.
 .[
 hemolymph mollusca
 .]
-That is, it has  circulatory systems just as we mammals.
+That is, molluscs have circulatory systems,
+but open ones (the haemolymph is pumped through the body tissues) as opposed to the closed systems we mammals have (the blood is pumped through vessels and capillaries).
+Pumping blood is an
+.I "invariant proper function"
+of the heart while having haemoglobin or haemocyanin are two
+\f[I]relative proper functions\f[P] (Figure 1).
+The circulatory system is an invariant and open and closed ones are again two relative ones.
 .so proper-functions.ms
 .PP
 Slugs store energy as glycogen and hibernate as juveniles and sometimes as eggs.
-To survive the winter (Q2) they catabolise to sugar (Q1),
+To survive the winter (Q3) they catabolise to sugar (Q1),
 glucose, which is released into its haemolymph as a cryoprotectant.
 This is similar to have antifreeze in the coolant of a car.
 The large red slug (\f[I]Arion rufus\f[P]) and the black slug (\f[I]Arion ater\f[P]) occur in Central and Northern Europe, respectively.
@@ -126,6 +133,9 @@ go further:
 .ps 10
 Artifacts that have been serving certain functions known to those who reproduce them and that are reproduced on this account (e.g., houshold screwdrivers) have these functions as direct proper functions.
 Behaviours that result from training of from trial-and-error learning involving correlations of a reward with the the behaviour have as a direct proper functions to produce that reward.
+.[ (
+Millikan 1984
+.], p. 28)
 .LP
 These are one type of function,
 but they arise through different reasons.
@@ -149,7 +159,7 @@ The theory claims the is arrived at through an optimisation process where the fr
 .QP
 .vs 12
 .ps 10
-We have inherited via evolution a free energy minimizing basin model selection process which can be read as natural selection or the other way around.
+We have inherited via evolution a free energy minimizing basin [\f[I]siq!\f[P]] model selection process which can be read as natural selection or the other way around.
 You can read natural selection as nature's way of doing basin model selection.\**
 .FS
 At 1:20:05 in the video by.
@@ -158,6 +168,7 @@ At 1:20:05 in the video by.
 Solms Friston 2026
 .]
 .FE
+It is Friston that is talking in the quotation.
 .LP
 Apart from functions and purposes appearing in natural processes,
 we frequently use the term form describing emotions like the lack of
@@ -173,6 +184,13 @@ Or as Albert Camus beautifully describes it:
 .vs 12
 .ps 10
 A world that can be explained even with bad reasons is a familiar world.
+.LP
+That sounds very much like surprise minimisation,
+as in Friston's free energy model.
+Camus continues:
+.QP
+.vs 12
+.ps 10
 But, on the other hand,
 in a universe suddenly divested of illusions and lights,
 man feels an alien,
@@ -185,7 +203,8 @@ is properly the feeling of absurdity.
 Camus Sisyphus
 .]
 .LP
-We need explanations
+We need explanations.
+Camus's 
 Here we have a description of the importance of telos,
 but it no longer belongs to cosmos as proposed by Anaxagoras,
 nor to a objectively existing good.
