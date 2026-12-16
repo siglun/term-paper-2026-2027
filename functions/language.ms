@@ -6,6 +6,7 @@ On the origin of functions by means of natural
 selection and other processes
 .AU
 Sigfrid Lundberg
+.ig
 .AB
 .LP
 .ps 10
@@ -15,6 +16,7 @@ because I hardly ever know what to summarize before I've written it.
 This in itself is most likey to be seen as a shortcoming,
 but be that as it may.
 .AE
+..
 .so ../margin-notes.ms
 .MNinit symmetric 3c 4c 1n BrillR 8z 9.6p black ""
 .section

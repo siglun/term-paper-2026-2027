@@ -37,7 +37,7 @@ sinews rather than by his judgement that it was best to stay.
 The tension between teleological and mechanical explanation that surfaces here
 has been present in Western philosophy ever since.
 .PP
-This might be one of the very earliest formulations of the idea that things are arranged the way they are because they are due to processes leading to predictable outcomes that are the \f[I]best\f[P] results.
+This quotation is one of earliest formulations of the idea that things are the way they are because it is \f[I]best\f[P] way.
 However, this raises three questions:
 .IP Q1 4.5n
 What is a

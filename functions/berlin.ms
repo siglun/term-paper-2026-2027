@@ -44,7 +44,7 @@ Berlin 1978
 .], p. 11)
 .LP
 It we should map our scheme with Berlin's description of the purposes of philosophy, we see that:
-The of philosophy are the devices (Q1),
+The of problems of philosophy are the devices (Q1),
 the cause is our need to understand ourselves (Q2) and
 the optimal philosophy is one that minimizes its internal contradictions (Q3).
 .PP
@@ -83,3 +83,6 @@ the old one might have mutated to become more benevolent,
 according to Nietzsche.
 I am not sure he is right,
 but who is attracted to old ideas?
+.PP
+The main difference between Dawkins and Nietzsche is that for the former it is the problem itself which is the unit that has to survive.
+For Nietzsche, on the other hand, the rate of spread of a problem is related to the power of the philosopher. OOops!!!
