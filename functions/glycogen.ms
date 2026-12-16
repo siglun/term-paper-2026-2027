@@ -70,6 +70,7 @@ $F$ is a proper function ($PF$) of $x$ if
 .EQ C (PF)
 PF(F,x) ^ \[hA] ^ C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
 .EN
+.so proper-functions.ms
 .LP
 Millikan notes that this very close to saying that $x$ exists in order to perform $F$.
 However, she use \[oq]because\[cq] more or less as meaning \[oq]explains\[cq]: 
@@ -101,7 +102,6 @@ of the heart, while having haemoglobin or haemocyanin are two
 \f[I]relative proper functions\f[P] (Figure 1).
 The circulatory system is an invariant function,
 whereas open and closed ones are again two relative functions.
-.so proper-functions.ms
 .PP
 Slugs store energy as glycogen and hibernate as juveniles and sometimes as eggs.
 To survive the winter (Q3) they catabolise to sugar (Q1),
@@ -126,90 +126,3 @@ define functions they arise as
 .vs 12
 .ps 10
 the sorts of purposes that we ordinarily attribute to biological devices such as hearts and inherited behaviours are direct proper functions, granted that our guesses about the evolutionary histories of these devices are correct\[em]our guesses about their \[oq]reasons for survival.\[cq]
-.LP
-However 
-.[ 
-#
-Millikan 1984
-.]
-go further:
-.QP
-.vs 12
-.ps 10
-Artifacts that have been serving certain functions known to those who reproduce them and that are reproduced on this account (e.g., houshold screwdrivers) have these functions as direct proper functions.
-Behaviours that result from training of from trial-and-error learning involving correlations of a reward with the the behaviour have as a direct proper functions to produce that reward.
-.[ (
-Millikan 1984
-.], p. 28)
-.LP
-Trial and error is an individual process,
-something we are engaged in throughout our lives from birth to death.
-It is one aspect of your continuous stream of perceptions and perhaps even consciousness.
-One theory that addresses this is the socalled free-energy principle,
-proposed by among others
-.[
-#
-friston 2009
-.]
-and colleagues.
-In brief it builds upon the obvious fact that each living being can be in a finite set states which includes that our body temperatures are close to 37\[de]C and that fishes occur in water.
-If we stay in that set we are typically subject to very few surprises.
-Through the perception stream, a being forms a set of beliefs about the world, a model of the reality.
-The beliefs are used to settle on which actions it can perform in any given time.
-The theory claims the is arrived at through an optimisation process where the free-energy is minimized.
-.QP
-.vs 12
-.ps 10
-We have inherited via evolution a free energy minimizing basin [\f[I]siq!\f[P]] model selection process which can be read as natural selection or the other way around.
-You can read natural selection as nature's way of doing basin model selection.\**
-.FS
-At 1:20:05 in the video by.
-.[ 
-#
-Solms Friston 2026
-.]
-.FE
-It is Friston that is talking in the quotation.
-.LP
-Apart from functions and purposes appearing in natural processes,
-we frequently use the term form describing emotions like the lack of
-.I purpose
-or
-.I meaning .
-.PP
-We observe the world.
-Try to understand it,
-and what we perceive affects our wellbeing.
-Or as Albert Camus beautifully describes it:
-.QP
-.vs 12
-.ps 10
-A world that can be explained even with bad reasons is a familiar world.
-.LP
-That sounds very much like surprise minimisation,
-as in Friston's free energy model.
-Camus continues:
-.QP
-.vs 12
-.ps 10
-But, on the other hand,
-in a universe suddenly divested of illusions and lights,
-man feels an alien,
-a stranger.
-His exile is without remedy since he is deprived of the memory of a lost home or the hope of a promised land.
-This divorce between man and his life,
-the actor and his setting,
-is properly the feeling of absurdity.
-.[
-Camus Sisyphus
-.]
-.LP
-We need explanations.
-Camus's 
-Here we have a description of the importance of telos,
-but it no longer belongs to cosmos as proposed by Anaxagoras,
-nor to a objectively existing good.
-Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
-but in the end Camus lets him create meaning in this life.
-The meaning of life is the fruit our own efforts,
-but that purpose does not belong to metaphysics but to the philosophy of language  or epistemology.

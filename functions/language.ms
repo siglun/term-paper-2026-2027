@@ -21,18 +21,6 @@ but be that as it may.
 .so plato.ms
 .section
 .so glycogen.ms
-.KF
-.PS 4.0c 6.0c
-copy "another-ess-graph.pic"
-.PE
-.QP
-.vs 12
-.ps 10
-Figure 2.
-An illustration of why an evolutionarily stable strategy or trait or property.
-See the main text for discussion.
-.sp
-.KE
 .section
 .so evolutionarily-stable-strategy.ms
 .section

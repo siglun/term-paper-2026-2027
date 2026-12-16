@@ -16,8 +16,10 @@ Hagnell  Hybridisation
 .]
 See above on how slugs store energy as glycogen which can be catabolised to sugar, glucose, which is released into its haemolymph as a cryoprotectant because of pronounced hyperglycemic response to low temperatures.
 .PP
-The hybrid was referred to as a super slug (supersnigel in Swedish) by
-.[
+What we see is an extended reproductively established family (Figure 1),
+including two species.
+The hybrid was referred to as a would-be super slug (supersnigel in Swedish) by
+.[ 
 #
 Hagnell  Hybridisation
 .]
@@ -42,6 +44,7 @@ the selection pressure for the phrase \f[I]super snail\f[P] seem to have been we
 It appears in the corpus a couple of years, but then it disappears.
 The general public did not need another term for an even more murderous slug,
 killer slug was enough.
-In particular since you have to dissect the slug under a microscope to distinguish between the varieties.
-Anyone can tell the difference between that black one native in Sweden and the murderous ones.
+In particular since you have to dissect the slug under a microscope to distinguish between the varieties the hybrid and the original Spanish slug.
+Anyone can tell the difference between that black one native in Sweden and any of the murderous ones.
 Regardless of its hyperglycemic response.
+Evolution did not favour the phrase  \f[I]super snail\f[P], only the hybrid.

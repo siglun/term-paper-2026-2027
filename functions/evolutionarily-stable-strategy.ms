@@ -23,7 +23,6 @@ even when they occur in hardly detectable numbers.
 .LP
 In terms of dynamical systems,
 the ESS is an equlibrium state which is not invasible or susceptibility to evolutionary change.
-Dynamical systems theory meets modality and possibilities and necessities.
 .PP
 The analysis below is inspired by.
 .[ 
@@ -37,6 +36,7 @@ This population grows according to some law $R$ such that its population changes
 .EQ I (1)
 N sub t+1 = N sub t left ( 1 + R( x , N sub t ) right )
 .EN
+.so another-ess-graph.ms
 Further,
 let $AA$ the be dominating genotype in the population,
 i.e. its wild type.
@@ -45,8 +45,7 @@ As long as the mutation is rare,
 that gene occurs in individuals with the genotype $Aa$.\**
 .FS
 Most plants and animals are diploid,
-which means that they have two genes of the same type.
-We say that they have two possible alleles.
+which means that they carry two copies of each gene.
 .FE
 The frequence of the $a$ allele $q approx M / ( 2 N + 2 M )$ is small in comparison with that of the $A$ allele which is $p = 1 - q$.
 Given the assumptions and the Hardy-Weinberg law, the frequencies of $AA$ is $p sup 2 approx 1$,
@@ -83,3 +82,6 @@ $R$ is at an extreme value with respect to $x = x *$ and because of the second d
 When  $delta x = 0$ the mutant is identical phenotypically with the wild type,
 and $R ( x *, N * , 0 ) = 0$.
 Hence we will see how evolutionary stability causes that a function is locally the best one.
+Obviously, $x$ is the the device (Q1), the reproductive rate $R$ is acted upon bhe natural selection (Q2) such that $R$ is maximised (Q3) at equilibrium.
+Thus far we have been discussing heritable traits,
+the development of humankind has not been limited that.

@@ -1,4 +1,92 @@
 .LP
+The use of tools is often seen as typical for us.
+They are described by 
+.[ 
+#
+Millikan 1984
+.]
+as follows:
+.QP
+.vs 12
+.ps 10
+Artifacts that have been serving certain functions known to those who reproduce them and that are reproduced on this account (e.g., houshold screwdrivers) have these functions as direct proper functions.
+Behaviours that result from training of from trial-and-error learning involving correlations of a reward with the the behaviour have as a direct proper functions to produce that reward.
+.[ (
+Millikan 1984
+.], p. 28)
+.PP
+Trial and error is an individual process,
+something we are engaged in throughout our lives from birth to death.
+It is one aspect of your continuous stream of perceptions and perhaps even consciousness.
+One theory that addresses this is the socalled free-energy principle,
+proposed by among others
+.[ 
+#
+friston 2009
+.]
+and colleagues.
+In brief it builds upon the obvious fact that each living being can be in a finite set states which includes that our body temperatures are close to 37\[de]C and that fishes occur in water.
+If we stay in that set we are typically subject to very few surprises.
+Through the perception stream, a being forms a set of beliefs about the world, a model of the reality.
+The beliefs are used to settle on which actions it can perform in any given time.
+The theory claims the is arrived at through an optimisation process where the free-energy is minimized.
+.QP
+.vs 12
+.ps 10
+We have inherited via evolution a free energy minimizing basin [\f[I]siq!\f[P]] model selection process which can be read as natural selection or the other way around.
+You can read natural selection as nature's way of doing basin model selection.\**
+.FS
+At 1:20:05 in the video by.
+.[ 
+#
+Solms Friston 2026
+.]
+It is Friston that is talking in the quotation.
+.FE
+.LP
+Apart from functions and purposes appearing in natural processes,
+we frequently use the term form describing emotions like the lack of
+.I purpose
+or
+.I meaning .
+.PP
+We observe the world.
+Try to understand it,
+and what we perceive affects our wellbeing.
+Or as Albert Camus beautifully describes it:
+.QP
+.vs 12
+.ps 10
+A world that can be explained even with bad reasons is a familiar world.
+.LP
+That sounds very much like surprise minimisation,
+as in Friston's free energy model.
+Camus continues:
+.QP
+.vs 12
+.ps 10
+But, on the other hand,
+in a universe suddenly divested of illusions and lights,
+man feels an alien,
+a stranger.
+His exile is without remedy since he is deprived of the memory of a lost home or the hope of a promised land.
+This divorce between man and his life,
+the actor and his setting,
+is properly the feeling of absurdity.
+.[
+Camus Sisyphus
+.]
+.LP
+We need explanations.
+Camus's 
+Here we have a description of the importance of telos,
+but it no longer belongs to cosmos as proposed by Anaxagoras,
+nor to a objectively existing good.
+Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
+but in the end Camus lets him create meaning in this life.
+The meaning of life is the fruit our own efforts,
+but that purpose does not belong to metaphysics but to the philosophy of language  or epistemology.
+.PP
 If we are to believe Amie L. Thomasson,
 then many ontological and metaphysical theories have passed their best-before dates.
 Her arguments are that current ontologies is far too complex
