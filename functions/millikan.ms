@@ -93,3 +93,16 @@ That cyclical process can be seen in Equation (PF).
 $x$ performs function $F$ because its descendant
 .I y 's
 property $C$ explains its performance of $F$ which together with $A(x,y)$ explains why $x$ has the same property $C$.
+The way
+.[ 
+#
+Millikan 1984
+.]
+define functions they arise as
+.QP
+.vs 12
+.ps 10
+the sorts of purposes that we ordinarily attribute to biological devices such as hearts and inherited behaviours are direct proper functions, granted that our guesses about the evolutionary histories of these devices are correct\[em]our guesses about their \[oq]reasons for survival.\[cq]
+.LP
+Millikan proposes a nuimber of different types of proper functions including the generic Direct Proper Function and more narrow types like Invariant, Relational  and Stabilizing.
+See Figure 1 for an overview.

@@ -28,7 +28,11 @@ Berlin 1978
 He does not say so explicitly,
 but throughout his text he talks about the subject-matter of a science as a corpus of categories, concepts, models etc. Let us refer to them as \f[I]the problems of philosophy.\fP\**
 .FS
-The similarity of this term with the title of a famous philopsophical booklet not a coincidence.
+I borrowed the title of the book by.
+.[ 
+#
+Russell  problems
+.]
 .FE
 He continues
 .QP
@@ -84,4 +88,4 @@ according to Nietzsche.
 I am not sure he is right,
 but who is attracted to old ideas?
 .PP
-The main difference between Dawkins and Nietzsche is that for the former it is the problem itself which is the unit that has to survive.
+Dawkins discusses the evolution of the memes.and Nietzsche is that for the former it is the problem itself which is the unit that has to survive.

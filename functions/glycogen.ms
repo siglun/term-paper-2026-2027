@@ -28,13 +28,3 @@ Slotsbo slugs 2012
 .PP
 That the central European large red slug and the northern black are one have this hyperglycemic response to low temperatures is a direct proper function.
 The fact that the hyperglycemic occurs as a response to a decrease in temperature makes it a relational proper function (Figure 1).
-The way
-.[ 
-#
-Millikan 1984
-.]
-define functions they arise as
-.QP
-.vs 12
-.ps 10
-the sorts of purposes that we ordinarily attribute to biological devices such as hearts and inherited behaviours are direct proper functions, granted that our guesses about the evolutionary histories of these devices are correct\[em]our guesses about their \[oq]reasons for survival.\[cq]
