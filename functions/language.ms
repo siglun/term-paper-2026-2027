@@ -22,6 +22,8 @@ but be that as it may.
 .section
 .so plato.ms
 .section
+.so millikan.ms
+.section
 .so glycogen.ms
 .section
 .so evolutionarily-stable-strategy.ms

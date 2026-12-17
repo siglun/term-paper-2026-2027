@@ -1,5 +1,6 @@
 .LP
-According to Plato, Anaxagoras proposed that Nous was the mechanism that bring order in Cosmos.
+.dropcap "According to," 3 red4 R Brill -0.1n 1n
+Plato, Anaxagoras proposed that Nous, Mind, was the mechanism that bring order in Cosmos.
 In
 .I Phaedo
 Plato lets Socrates tell a story
@@ -19,11 +20,9 @@ the directing Mind would direct everything and arrange each thing in the way tha
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]c)
 .LP
-In the
-.I Phaedo
-Socrates recounts how he was delighted to hear that Anaxagoras made Mind,
+Socrates recounts how he was delighted to hear that made Mind,
 .I nous ,
-the cause that sets all things in order.
+sets all things in order.
 .[ (
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]99d)
@@ -64,11 +63,10 @@ So do scholars of many academic disciplines, including physics.
 Kodaj defense of teleological intuitions 2023
 .]
 .PP
-This essay is an attempt to study the three questions,
-and in particular what kind of natural laws that can give rise to explanatory purposes.
+This essay is an attempt to study the three questions.
+My aim is to make likely that behind anything that seems to have a function there is a process that make it so.
 First I write about proper functions and how they relate to biology.
 Then I formally show that evolutionary stability is a sufficient condition for a function being locally the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
 I also briefly mention other mechanisms that can yield similar results.
-.PP
 I then present a worked example of how biological processes in nature create changes in human language.
 Finally I offer some speculation on how philosophy itself can possibly evolve through selection processes.

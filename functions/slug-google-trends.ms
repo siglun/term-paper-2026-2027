@@ -22,16 +22,16 @@ whereas here in Denmark and Sweden we wait until June\[en]July is significant.
 It is possible to summarize the data for each year with a simple index.
 I call it the mean day of searches, $d bar$.
 Let $I sub d$ be the search interest for a given day $d$, ($d = 1 ... 366$ allowing for leap years).
-Then the mean day of searches is
+Then the mean day\** of searches is
 .EQ C (5)
 d bar = { sum from d=1 to 366  d I sub d} over { sum from d=1 to 366 I sub d }
 .EN
-Think of the bars of Figure 5 as related to the distributions of the days\** the gardening public searches for killer slugs in three languages in three countries.
 .FS
 The day numbers refer to the first of each month,
 so the true centre of the season is about two weeks later than the computed value.
 This offset is the same for all years and countries and does not affect comparisons.
 .FE
+Think of the bars of Figure 5 as related to the distributions of the days the gardening public searches for killer slugs in three languages in three countries.
 Then you can think of $d bar$ as the center of gravity for such a distribution.
 Figure 6 shows how that quantity changes over time.
 Denmark and Sweden are following each other,

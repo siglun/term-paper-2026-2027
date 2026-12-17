@@ -85,4 +85,3 @@ I am not sure he is right,
 but who is attracted to old ideas?
 .PP
 The main difference between Dawkins and Nietzsche is that for the former it is the problem itself which is the unit that has to survive.
-For Nietzsche, on the other hand, the rate of spread of a problem is related to the power of the philosopher. OOops!!!
