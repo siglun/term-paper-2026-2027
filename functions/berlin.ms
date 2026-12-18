@@ -34,7 +34,7 @@ I borrowed the title of the book by.
 Russell  problems
 .]
 .FE
-He continues
+Berlin continues
 .QP
 .vs 12
 .ps 10
@@ -49,18 +49,35 @@ Berlin 1978
 .LP
 It we should map our scheme with Berlin's description of the purposes of philosophy, we see that:
 The of problems of philosophy are the devices (Q1),
-the cause is our need to understand ourselves (Q2) and
+and they are not amenable to mathematical modelling nor empirical study.
+The cause is our need to understand ourselves (Q2) and
 the optimal philosophy is one that minimizes its internal contradictions (Q3).
 .PP
-One view on how philosophy evolves is that it does so by selection on individual problems that behave like memes sensu.
+I could not agree more with Berlin on the point Q2,
+that the aim of philosophy is to help us humans to understand ourselves.
+However,
+to me it is obvious that we need all kinds of methods to study urgent problems for humanmankind,
+and philosophers cannot afford to let other disciplines monopolise any method.
+.PP
+A philosophical problem can be published and available for adoption by philosophers.
+How attractive they are can be measured by their adoption rate,
+as it is done in, for instance, the PhilPapers Survey.
+.[
+Bourget Chalmers 2023
+.]
+The other side of the coin is the production rate.
+That is,
+the frequency by which philosophical problems are discussed and published.
+The size and composition of the corpus of philosophical problems is determined by the balance between the two forces production and adoption.
+.PP
+The adoption rate of individual philosophical problems behaves like memes sensu.
 .[ 
 #
 dawkins 1978
 .]
-Berlin would maintain that the force would still be to allow humans maximize their understanding of themselves.
 Dawkins' view of cultural evolution is that each meme is on its own,
 competing with all other ones;
-all other \f[I]problems of philosophy.\fP
+in this case all other \f[I]problems of philosophy\fP.
 Nietsche offers an alternative view claiming that the age of a problem plays a role:
 .QP
 .vs 12
@@ -80,7 +97,7 @@ But eventually all land is exploited,
 and the ploughshare of evil must come again and again.
 .[ (
 Nietzsche Gay Science
-.], GS 4)
+.], GS \[Do]4)
 .LP
 The new ideas are aggressive,
 the old one might have mutated to become more benevolent,
@@ -88,4 +105,33 @@ according to Nietzsche.
 I am not sure he is right,
 but who is attracted to old ideas?
 .PP
-Dawkins discusses the evolution of the memes.and Nietzsche is that for the former it is the problem itself which is the unit that has to survive.
+The production and publication of philosophical problems is more determined by academic prestige,
+what is likely to yield a grant or tenure or both.
+Again, Nietzsche is a proponent:
+.QP
+.vs 12
+.ps 10
+Change in common taste is more important than that in opinions;
+opinions along with proofs, refutations, and the whole intellectual masquerade are only symptoms of a changed taste and most certainly not what they are so often taken to be,
+its causes.
+How does common taste change?
+Through individuals\[em]powerful, influential, and without any sense of shame
+.[ (
+Nietzsche Gay Science
+.], GS \[Do]39)
+.ig
+\[em]who announce and tyrannically enforce their
+\f[I]hoc est ridiculum, hoc est absurdum\f[P],
+i.e. the judgement of their taste and disgust: thus they put many under pressure, which gradually turns into a habit among even more and finally becomes a need of everyone.
+..
+.LP
+So we have formulated a theory on the where we see philosophy as populated with philosophical problems behaving like memes.
+The number of philosophical problems in a philosophy seem to be depend on
+.IP \[bu]
+They are adopted based on their attractiveness (Dawkins)
+.IP \[bu]
+and that they are new and fresh and aggressive (Nietzsche),
+.IP \[bu]
+and rejected because their age and (Nietzsche).
+.LP
+We can always hope that need to understand ourselves has some bearing on the problem, but who knows.
