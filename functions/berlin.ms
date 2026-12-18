@@ -128,7 +128,7 @@ i.e. the judgement of their taste and disgust: thus they put many under pressure
 ..
 .LP
 So we have formulated a theory where we see philosophy as populated with philosophical problems behaving like memes.
-The number of philosophical problems in a philosophy seems to depend on the production which is driven by prestige and grants, adoption by attractiveness and novelty, loss by caused by exhaustion.
+The number of philosophical problems in a philosophy seems to depend on the production which is driven by prestige and grants, adoption by attractiveness and novelty, loss caused by exhaustion.
 .ig
 
 .IP \[bu]
