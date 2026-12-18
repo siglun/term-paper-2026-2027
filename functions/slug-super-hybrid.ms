@@ -47,4 +47,4 @@ killer slug was enough.
 In particular since you have to dissect the slug under a microscope to distinguish between the varieties the hybrid and the original Spanish slug.
 Anyone can tell the difference between that black one native in Sweden and any of the murderous ones.
 Regardless of its hyperglycemic response.
-Evolution did not favour the phrase  \f[I]super snail\f[P], only the hybrid.
+Natural selection did not favour the phrase  \f[I]super snail\f[P], only the actual biological hybrid.
