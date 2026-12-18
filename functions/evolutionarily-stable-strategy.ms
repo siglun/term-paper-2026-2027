@@ -20,7 +20,6 @@ Maynard Smith evolution theory games
 Hence, an ESS is characterised by that when a strategy is adopted by a majority of a population no mutant is able to invade that population when rare.
 Here we see how the properties of few individuals are having crucial importance of the fate of the many,
 even when they occur in hardly detectable numbers.
-.LP
 In terms of dynamical systems,
 the ESS is an equlibrium state which is not invasible or susceptibility to evolutionary change.
 .PP

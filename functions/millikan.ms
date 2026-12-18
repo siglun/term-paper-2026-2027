@@ -57,12 +57,12 @@ $expl$ such that $phi expl psi$ means that given that the fact that $phi$ that
 why $psi$.
 We also need the
 .I "ancestor of"
-relation $A(x,y)$ which means that individual $y$ is the ancestor of $x$.
+relation $A(x,y)$ which means that individual $x$ is the ancestor of $y$.
 Thus $F$ is a direct proper function of $x$
 .IP 1.
 if $x$ has property $C$, and
 .IP 2.
-if there exists $y$ which is an ancestor of $x$, and
+if there exists $x$ which is an ancestor of $y$, and
 .IP 3.
 $y$ has property $C$.
 This fact explains why $y$ performs function $F$.
@@ -72,7 +72,7 @@ Points 2 and 3 together explains why $x$ has $C$.
 Or as a formula:
 $F$ is a proper function ($PF$) of $x$ if
 .EQ C (PF)
-PF(F,x) ^ \[hA] ^ C x  and left (  exists(y)  left [ A(x,y)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
+PF(F,x) ^ \[hA] ^ C x  and left (  exists(y)  left [ A(y,x)  and  C y  and  ( C y  expl  F y ) right ]  expl  C x  right )
 .EN
 .so proper-functions.ms
 .LP
@@ -92,7 +92,7 @@ Millikan language thought
 That cyclical process can be seen in Equation (PF).
 $x$ performs function $F$ because its descendant
 .I y 's
-property $C$ explains its performance of $F$ which together with $A(x,y)$ explains why $x$ has the same property $C$.
+property $C$ explains its performance of $F$ which together with $A(y,x)$ explains why $x$ has the same property $C$.
 The way
 .[ 
 #

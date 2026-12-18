@@ -20,9 +20,7 @@ the directing Mind would direct everything and arrange each thing in the way tha
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]c)
 .LP
-Socrates recounts how he was delighted to hear that made Mind,
-.I nous ,
-sets all things in order.
+Socrates recounts how he was delighted to hear that made Mind sets all things in order.
 .[ (
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]99d)

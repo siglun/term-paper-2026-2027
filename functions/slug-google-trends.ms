@@ -136,9 +136,10 @@ climatology  Precipitation
 .sp
 .KE
 .PP
-Precipitation is directly influencing the survival and reproduction.
-The human response slug invasion and Google search can be described using the vocabulary proposed by.
-.[ 
-#
+Precipitation is directly influencing the survival and reproduction of slugs.
+The use of words and language is a direct proper function,
+.[
 Millikan Language Thought 1984
 .]
+used by the gardening public.
+It has not escaped my attention that the gardening public has more time to search Google when it is raining.
