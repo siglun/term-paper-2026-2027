@@ -26,7 +26,7 @@ Berlin 1978
 .], p. 11)
 .LP
 He does not say so explicitly,
-but throughout his text he talks about the subject-matter of a science as a corpus of categories, concepts, models etc. Let us refer to them as \f[I]the problems of philosophy.\fP\**
+but throughout his text he talks about the subject-matter of a science as a corpus of categories, concepts, models etc. Let us refer to them as \f[I]problems of philosophy.\fP\**
 .FS
 I borrowed the title of the book by.
 .[ 
@@ -56,7 +56,7 @@ the optimal philosophy is one that minimizes its internal contradictions (Q3).
 I could not agree more with Berlin on the point Q2,
 that the aim of philosophy is to help us humans to understand ourselves.
 However,
-to me it is obvious that we need all kinds of methods to study urgent problems for humanmankind,
+to me it is obvious that we need all kinds of methods to study urgent problems for humankind,
 and philosophers cannot afford to let other disciplines monopolise any method.
 .PP
 A philosophical problem can be published and available for adoption by philosophers.
@@ -132,6 +132,6 @@ They are adopted based on their attractiveness (Dawkins)
 .IP \[bu]
 and that they are new and fresh and aggressive (Nietzsche),
 .IP \[bu]
-and rejected because their age and (Nietzsche).
+and rejected because of their age and (Nietzsche).
 .LP
 We can always hope that need to understand ourselves has some bearing on the problem, but who knows.

@@ -104,5 +104,5 @@ define functions they arise as
 .ps 10
 the sorts of purposes that we ordinarily attribute to biological devices such as hearts and inherited behaviours are direct proper functions, granted that our guesses about the evolutionary histories of these devices are correct\[em]our guesses about their \[oq]reasons for survival.\[cq]
 .LP
-Millikan proposes a nuimber of different types of proper functions including the generic Direct Proper Function and more narrow types like Invariant, Relational  and Stabilizing.
+Millikan proposes a number of different types of proper functions including the generic Direct Proper Function and more narrow types like Invariant, Relational  and Stabilizing.
 See Figure 1 for an overview.

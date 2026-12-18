@@ -35,7 +35,7 @@ The data used is available from this project's GitHub page.
 Lundberg Data scripts sources
 .]
 .PP
-While the hybrid \f[I]Arion ater \[mu] vulgaris\f[P] is fertile and preading rapidly through the areas where it has been observed,
+While the hybrid \f[I]Arion ater \[mu] vulgaris\f[P] is fertile and spreading rapidly through the areas where it has been observed,
 for instance in Switzerland,
 .[
 invading Arion pest slugs

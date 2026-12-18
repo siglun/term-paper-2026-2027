@@ -33,7 +33,7 @@ The theory claims the is arrived at through an optimisation process where the fr
 .QP
 .vs 12
 .ps 10
-We have inherited via evolution a free energy minimizing basin [\f[I]siq!\f[P]] model selection process which can be read as natural selection or the other way around.
+We have inherited via evolution a free energy minimizing basin [\f[I]sic!\f[P]] model selection process which can be read as natural selection or the other way around.
 You can read natural selection as nature's way of doing basin model selection.\**
 .FS
 At 1:20:05 in the video by.

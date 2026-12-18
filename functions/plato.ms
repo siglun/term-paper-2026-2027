@@ -1,5 +1,5 @@
 .LP
-.dropcap "According to," 3 red4 R Brill -0.1n 1n
+.dropcap "According to" 3 red4 R Brill -0.1n 1n
 Plato, Anaxagoras proposed that Nous, Mind, was the mechanism that bring order in Cosmos.
 In
 .I Phaedo

@@ -20,7 +20,7 @@ To survive the winter (Q3) they catabolise to sugar (Q1),
 glucose, which is released into its haemolymph as a cryoprotectant.
 This is similar to have antifreeze in the coolant of a car.
 The large red slug (\f[I]Arion rufus\f[P]) and the black slug (\f[I]Arion ater\f[P]) occur in Central and Northern Europe, respectively.
-Both of them a capable of survive fairly long periods of freezing because of pronounced hyperglycemic response to low temperatures.
+Both of them are capable of survive fairly long periods of freezing because of pronounced hyperglycemic response to low temperatures.
 The Spanish slug \f[I]Arion vulgaris\f[P] is much less capable releasing glucose into its circulation system.
 .[
 Slotsbo slugs 2012

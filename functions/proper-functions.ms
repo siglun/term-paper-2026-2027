@@ -42,7 +42,7 @@ Eg. a chameleon changes its skin colour.
 .br
 (iv) Stabilising (or standardising) functions are those that when used or performed they help to preserve the corresponding character.
 .br
-(v) The device having a relational proper function requires itself adapted proper function. Eg., when chameleon changes changes colour to a specific colour (green say), this change is such a function.
+(v) The device having a relational proper function requires itself adapted proper function. Eg., when chameleon changes colour to a specific colour (green say), this change is such a function.
 .br
 (vi) A derived proper function is a response provided by an legacy properties to a novel sitution,
 such as our biology copes with mobile phones

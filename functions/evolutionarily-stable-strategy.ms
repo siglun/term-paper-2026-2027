@@ -81,6 +81,6 @@ $R$ is at an extreme value with respect to $x = x *$ and because of the second d
 When  $delta x = 0$ the mutant is identical phenotypically with the wild type,
 and $R ( x *, N * , 0 ) = 0$.
 Hence we will see how evolutionary stability causes that a function is locally the best one.
-Obviously, $x$ is the the device (Q1), the reproductive rate $R$ is acted upon bhe natural selection (Q2) such that $R$ is maximised (Q3) at equilibrium.
+Obviously, $x$ is the the device (Q1), the reproductive rate $R$ is acted upon by the natural selection (Q2) such that $R$ is maximised (Q3) at equilibrium.
 Thus far we have been discussing heritable traits,
 the development of humankind has not been limited that.
