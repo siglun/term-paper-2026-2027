@@ -16,7 +16,7 @@ copy "data/korp-supersnigel.text" thru {
 .vs 12
 .ps 10
 Figure 3.
-The occurence of the Swedish words corresponding to killer slug and super slug respectively.
+The occurrence of the Swedish words corresponding to killer slug and super slug respectively.
 Those words are
 .I mördarsnigel
 (white) and
@@ -36,7 +36,7 @@ Borin Korp
 .FS
 See also https://sprakbanken.se/en/platforms/korp
 .FE
-Super snail and supersnigel were used in English and Swedish to describe  \f[I]Arion ater \[mu] vulgaris\f[P], i.e.,  the hybrid between European black slug (\f[I]Arion ater\f[P]) and Spanish or Iberian slug (\f[I]Arion vulgaris\f[P]).
+Super snail and supersnigel were used in English and Swedish to describe \f[I]Arion ater \[mu] vulgaris\f[P], i.e., the hybrid between the European black slug (\f[I]Arion ater\f[P]) and the Spanish or Iberian slug (\f[I]Arion vulgaris\f[P]).
 Information about the hybrid was first published by.
 .[ 
 #

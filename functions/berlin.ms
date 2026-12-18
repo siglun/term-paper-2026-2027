@@ -5,7 +5,7 @@
 Berlin 1978
 .]
 in an essay entitled \[oq]The purpose of philosophy\[cq].
-He concludes that philosophy has its purpose to solve problems that can be studied neither with empiricial tests, nor be found using mathematics or logic.
+He concludes that philosophy has its purpose to solve problems that can be studied neither with empirical tests, nor be found using mathematics or logic.
 .QP
 .vs 12
 .ps 10
@@ -47,9 +47,9 @@ The goal of philosophy is always the same, to assist men to understand themselve
 Berlin 1978
 .], p. 11)
 .LP
-It we should map our scheme with Berlin's description of the purposes of philosophy, we see that:
-The of problems of philosophy are the devices (Q1),
-and they are not amenable to mathematical modelling nor empirical study.
+If we map our scheme onto Berlin's description of the purposes of philosophy, we see that:
+The problems of philosophy are the devices (Q1),
+and they are amenable neither to mathematical modelling nor to empirical study.
 The cause is our need to understand ourselves (Q2) and
 the optimal philosophy is one that minimizes its internal contradictions (Q3).
 .PP
@@ -61,13 +61,13 @@ and philosophers cannot afford to let other disciplines monopolise any method.
 .PP
 A philosophical problem can be published and available for adoption by philosophers.
 How attractive they are can be measured by their adoption rate,
-as it is done in, for instance, the PhilPapers Survey.
+as is done in, for instance, the PhilPapers Survey.
 .[
 Bourget Chalmers 2023
 .]
 The other side of the coin is the production rate.
 That is,
-the frequency by which philosophical problems are discussed and published.
+the frequency with which philosophical problems are discussed and published.
 The size and composition of the corpus of philosophical problems is determined by the balance between the two forces production and adoption.
 .PP
 The adoption rate of individual philosophical problems behaves like memes sensu.
@@ -78,7 +78,7 @@ dawkins 1978
 Dawkins' view of cultural evolution is that each meme is on its own,
 competing with all other ones;
 in this case all other \f[I]problems of philosophy\fP.
-Nietsche offers an alternative view claiming that the age of a problem plays a role:
+Nietzsche offers an alternative view claiming that the age of a problem plays a role:
 .QP
 .vs 12
 .ps 10
@@ -97,10 +97,10 @@ But eventually all land is exploited,
 and the ploughshare of evil must come again and again.
 .[ (
 Nietzsche Gay Science
-.], GS \[Do]4)
+.], GS \[sc]4)
 .LP
 The new ideas are aggressive,
-the old one might have mutated to become more benevolent,
+the old ones might have mutated to become more benevolent,
 according to Nietzsche.
 I am not sure he is right,
 but who is attracted to old ideas?
@@ -118,20 +118,20 @@ How does common taste change?
 Through individuals\[em]powerful, influential, and without any sense of shame
 .[ (
 Nietzsche Gay Science
-.], GS \[Do]39)
+.], GS \[sc]39)
 .ig
 \[em]who announce and tyrannically enforce their
 \f[I]hoc est ridiculum, hoc est absurdum\f[P],
 i.e. the judgement of their taste and disgust: thus they put many under pressure, which gradually turns into a habit among even more and finally becomes a need of everyone.
 ..
 .LP
-So we have formulated a theory on the where we see philosophy as populated with philosophical problems behaving like memes.
-The number of philosophical problems in a philosophy seem to be depend on
+So we have formulated a theory where we see philosophy as populated with philosophical problems behaving like memes.
+The number of philosophical problems in a philosophy seems to depend on
 .IP \[bu]
 They are adopted based on their attractiveness (Dawkins)
 .IP \[bu]
 and that they are new and fresh and aggressive (Nietzsche),
 .IP \[bu]
-and rejected because of their age and (Nietzsche).
+and rejected because of their age (Nietzsche).
 .LP
-We can always hope that need to understand ourselves has some bearing on the problem, but who knows.
+We can always hope that the need to understand ourselves has some bearing on the problem, but who knows.

@@ -1,9 +1,9 @@
 .LP
 .dropcap "According to" 3 red4 R Brill -0.1n 1n
-Plato, Anaxagoras proposed that Nous, Mind, was the mechanism that bring order in Cosmos.
+Plato, Anaxagoras proposed that Nous, Mind, was the mechanism that brings order to Cosmos.
 In
 .I Phaedo
-Plato lets Socrates tell a story
+Plato lets Socrates tell a story:
 .QP
 .ps 10
 .vs 12
@@ -20,7 +20,7 @@ the directing Mind would direct everything and arrange each thing in the way tha
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]c)
 .LP
-Socrates recounts how he was delighted to hear that made Mind sets all things in order.
+Socrates recounts how he was delighted to hear that Mind sets all things in order.
 .[ (
 Plato Phaedo Cooper
 .], Phaedo 97b\[en]99d)
@@ -34,7 +34,7 @@ sinews rather than by his judgement that it was best to stay.
 The tension between teleological and mechanical explanation that surfaces here
 has been present in Western philosophy ever since.
 .PP
-This quotation is one of earliest formulations of the idea that things are the way they are because it is \f[I]best\f[P] way.
+This quotation is one of the earliest formulations of the idea that things are the way they are because it is the \f[I]best\f[P] way.
 However, this raises three questions:
 .IP Q1 4.5n
 What is a
@@ -62,7 +62,7 @@ Kodaj defense of teleological intuitions 2023
 .]
 .PP
 This essay is an attempt to study the three questions.
-My aim is to make likely that behind anything that seems to have a function there is a process that make it so.
+My aim is to make likely that behind anything that seems to have a function there is a process that makes it so.
 First I write about proper functions and how they relate to biology.
 Then I formally show that evolutionary stability is a sufficient condition for a function being locally the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
 I also briefly mention other mechanisms that can yield similar results.

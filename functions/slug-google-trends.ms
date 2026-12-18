@@ -7,9 +7,9 @@
 .section
 .LP
 We saw above that the Spanish slug, \f[I]Arion vulgaris\f[P], had established itself in Sweden by 1975 and how it became known as mördarsnigel (killer slug) in the country during the early 1990s.
-We can follow the the gardening public's desperation when facing the invasion using Google Trends.
+We can follow the gardening public's desperation when facing the invasion using Google Trends.
 See Figure 4 for the use of those words for UK, Denmark and Sweden from 2004 to 2025.
-The data collected and the scripts used for calculations is on Github.
+The data collected and the scripts used for calculations are on GitHub.
 .[
 Lundberg scripts data sources methods
 .]
@@ -32,11 +32,11 @@ so the true centre of the season is about two weeks later than the computed valu
 This offset is the same for all years and countries and does not affect comparisons.
 .FE
 Think of the bars of Figure 5 as related to the distributions of the days the gardening public searches for killer slugs in three languages in three countries.
-Then you can think of $d bar$ as the center of gravity for such a distribution.
+Then you can think of $d bar$ as the centre of gravity for such a distribution.
 Figure 6 shows how that quantity changes over time.
 Denmark and Sweden are following each other,
 because of the climates.
-UK searches peaks earlier in Figure 5, and consequently $d bar$ for each year lies below the Scandinavian.
+UK searches peak earlier in Figure 5, and consequently $d bar$ for each year lies below the Scandinavian ones.
 The $d bar$ is high for years that the slug season is late.
 .KF
 .G1
@@ -80,9 +80,9 @@ copy "data/mean-search-day-dk.tsv" thru {
 .vs 12
 .ps 10
 Figure 6. Mean day of searches (see Equation 5).
-The two Scandinavian countries exhibits similar graphs for
-\[oq]dræbersnegl\[cq] and \[oq]mördarsnigel\[cq] (Danish and Swedish),
-whereas in the gardening people in the UK search for \[oq]killer slug\[cq] almost a month earlier.
+The two Scandinavian countries exhibit similar graphs for
+\[oq]dræbersnegle\[cq] and \[oq]mördarsnigel\[cq] (Danish and Swedish),
+whereas the gardening people in the UK search for \[oq]killer slug\[cq] almost a month earlier.
 .sp
 .KE
 .KF
@@ -124,7 +124,7 @@ END
 Figure 7.
 Mean day of searches (see Equation 5),
 graphed against mean annual precipitation.
-The precipitation data was downloaded from World Bank Group's Climate Change Knowledge Portal
+The precipitation data was downloaded from World Bank Group's Climate Change Knowledge Portal.
 .[
 climatology  Precipitation
 .]
@@ -134,11 +134,11 @@ climatology  Precipitation
 Precipitation is directly influencing the survival and reproduction of slugs.
 It favours plants as well.
 In Figure 7 I plot $d bar$ against mean annual precipitation.
-There is strong correlation between the two,
-I tried correlating $d bar$ agains mean annyual temperature but there was no significance.
+There is a strong correlation between the two.
+I tried correlating $d bar$ against mean annual temperature but there was no significance.
 The use of words and language is a direct proper function,
 .[
 Millikan Language Thought 1984
 .]
 used by the gardening public.
-From personal experience I ensure you that the gardening public has more time to search Google when it is raining, than when it is nice and warm.
+From personal experience I assure you that the gardening public has more time to search Google when it is raining than when it is nice and warm.

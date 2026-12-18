@@ -9,8 +9,8 @@ as follows:
 .QP
 .vs 12
 .ps 10
-Artifacts that have been serving certain functions known to those who reproduce them and that are reproduced on this account (e.g., houshold screwdrivers) have these functions as direct proper functions.
-Behaviours that result from training of from trial-and-error learning involving correlations of a reward with the the behaviour have as a direct proper functions to produce that reward.
+Artifacts that have been serving certain functions known to those who reproduce them and that are reproduced on this account (e.g., household screwdrivers) have these functions as direct proper functions.
+Behaviours that result from training or from trial-and-error learning involving correlations of a reward with the behaviour have as a direct proper function to produce that reward.
 .[ (
 Millikan 1984
 .], p. 28)
@@ -18,18 +18,18 @@ Millikan 1984
 Trial and error is an individual process,
 something we are engaged in throughout our lives from birth to death.
 It is one aspect of your continuous stream of perceptions and perhaps even consciousness.
-One theory that addresses this is the socalled free-energy principle,
+One theory that addresses this is the so-called free-energy principle,
 proposed by among others
 .[ 
 #
 friston 2009
 .]
 and colleagues.
-In brief it builds upon the obvious fact that each living being can be in a finite set states which includes that our body temperatures are close to 37\[de]C and that fishes occur in water.
+In brief it builds upon the obvious fact that each living being can be in a finite set of states which includes that our body temperatures are close to 37\[de]C and that fishes occur in water.
 If we stay in that set we are typically subject to very few surprises.
-Through the perception stream, a being forms a set of beliefs about the world, a model of the reality.
-The beliefs are used to settle on which actions it can perform in any given time.
-The theory claims the is arrived at through an optimisation process where the free-energy is minimized.
+Through the perception stream, a being forms a set of beliefs about the world, a model of reality.
+The beliefs are used to settle on which actions it can perform at any given time.
+The theory claims that this is arrived at through an optimisation process where the free-energy is minimized.
 .QP
 .vs 12
 .ps 10
@@ -45,7 +45,7 @@ It is Friston that is talking in the quotation.
 .FE
 .LP
 Apart from functions and purposes appearing in natural processes,
-we frequently use the term form describing emotions like the lack of
+we frequently use the terms for describing emotions like the lack of
 .I purpose
 or
 .I meaning .
@@ -78,18 +78,17 @@ Camus Sisyphus
 .]
 .LP
 We need explanations.
-Camus's 
 Here we have a description of the importance of telos,
 but it no longer belongs to cosmos as proposed by Anaxagoras,
-nor to a objectively existing good.
+nor to an objectively existing good.
 Sisyphus is condemned by Zeus to push his boulder to the top of a mountain,
 but in the end Camus lets him create meaning in this life.
-The meaning of life is the fruit our own efforts,
-but that purpose does not belong to metaphysics but to the philosophy of language  or epistemology.
+The meaning of life is the fruit of our own efforts,
+but that purpose does not belong to metaphysics but to the philosophy of language or epistemology.
 .PP
 If we are to believe Amie L. Thomasson,
 then many ontological and metaphysical theories have passed their best-before dates.
-Her arguments are that current ontologies is far too complex
+Her arguments are that current ontologies are far too complex
 .[
 Thomasson easy
 .]
@@ -100,11 +99,11 @@ Thomasson 2026
 and that it therefore must be made
 .I functional
 again.
-By functional she does not mean that someone should repair metaphysics but that the old quinean ontologies should be retired.
+By functional she does not mean that someone should repair metaphysics but that the old Quinean ontologies should be retired.
 In metaphysics entities should be studied based on their functions.
 Not their properties,
-which is actually more less the opposite of Quine's view. 
-Quine wrote
+which is actually more or less the opposite of Quine's view.
+Quine wrote:
 .QP
 .vs 12
 .ps 10
@@ -113,7 +112,7 @@ a theory is [ontologically] committed to those and only those entities to which 
 Quine what there is
 .]
 .LP
-Another way to think of this would be to choose ones study objects based on whether they are amenable to first order logic.
+Another way to think of this would be to choose one's study objects based on whether they are amenable to first order logic.
 .PP
 Following Quine's seminal paper,
 philosophers started to interest themselves in metaphysical issues after the low-water mark after the onslaught of the Vienna school and the positivists.
@@ -122,14 +121,14 @@ During the following renaissance metaphysicians studied explanatory power of ent
 Thomasson Rethinking
 .]
 .PP
-It would be to go far beyond the scope of this text to review those various metaphysical disciplines;
+It would go far beyond the scope of this text to review those various metaphysical disciplines;
 rather we go directly to Thomasson's preferred road forward,
 which is the functional approach strengthened with conceptual engineering.
 .[ (
 Thomasson Rethinking
 .], p. 103\[en]131)
 Rethinking does not come for free.
-Thomasson writes.
+Thomasson writes:
 .QS
 .LP
 .vs 12

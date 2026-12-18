@@ -26,7 +26,7 @@ arrow dashed to Der.s
 .LP
 .vs 12
 .ps 10
-Figure 1. A taxonomy of different forms of functions accoring to.
+Figure 1. A taxonomy of different forms of functions according to.
 .[
 Millikan  language thought 
 .]
@@ -38,14 +38,14 @@ A REF is a Reproductively Established Family.
 (ii) An invariant proper function is the basic mechanism performed; if a chameleon changes colour in response to background colour, the function to protect from predation is the invariant function.
 .br
 (iii) A relational function is one which is performed in relation to something else, for example an environmental condition.
-Eg. a chameleon changes its skin colour.
+E.g. a chameleon changes its skin colour.
 .br
-(iv) Stabilising (or standardising) functions are those that when used or performed they help to preserve the corresponding character.
+(iv) Stabilising (or standardising) functions are those that when used or performed help to preserve the corresponding character.
 .br
-(v) The device having a relational proper function requires itself adapted proper function. Eg., when chameleon changes colour to a specific colour (green say), this change is such a function.
+(v) The device having a relational proper function itself requires an adapted proper function. E.g., when a chameleon changes colour to a specific colour (green say), this change is such a function.
 .br
-(vi) A derived proper function is a response provided by an legacy properties to a novel sitution,
-such as our biology copes with mobile phones
+(vi) A derived proper function is a response provided by legacy properties to a novel situation,
+such as how our biology copes with mobile phones.
 .QE
 .sp
 .KE

@@ -38,10 +38,10 @@ Mendel Gregor  Pflanzenhybriden
 .]
 Also, assume that point c. below is satisfied.
 .IP c.
-For each property in  $P = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ which is copied from $x$ to $y$ is done so through laws that apply to $P$ and these laws are such that they determine the direction of causality from $x$ to $y$.
+Each property in $P = ( p sub 1 , ^ p sub 2 , ^ p sub 3 , ^ ... ) $ is copied from $x$ to $y$ through laws that apply to $P$ and these laws are such that they determine the direction of causality from $x$ to $y$.
 .LP
 With this setup she gives a definition of what constitutes direct proper functions,
-and what are they supposed to explain:
+and what they are supposed to explain:
 .QP
 .vs 12
 .ps 10
@@ -52,7 +52,7 @@ Millikan language thought
 .LP
 I believe this can be formalized. We introduce the operator
 .I explains ,
-$expl$ such that $phi expl psi$ means that given that the fact that $phi$ that
+$expl$ such that $phi expl psi$ means that the fact that $phi$
 .I explains
 why $psi$.
 We also need the
@@ -67,7 +67,7 @@ if there exists $x$ which is an ancestor of $y$, and
 $y$ has property $C$.
 This fact explains why $y$ performs function $F$.
 .IP 4.
-Points 2 and 3 together explains why $x$ has $C$.
+Points 2 and 3 together explain why $x$ has $C$.
 .LP
 Or as a formula:
 $F$ is a proper function ($PF$) of $x$ if
@@ -76,8 +76,8 @@ PF(F,x) ^ \[hA] ^ C x  and left (  exists(y)  left [ A(y,x)  and  C y  and  ( C 
 .EN
 .so proper-functions.ms
 .LP
-Millikan notes that this very close to saying that $x$ exists in order to perform $F$.
-However, she use \[oq]because\[cq] more or less as meaning \[oq]explains\[cq]: 
+Millikan notes that this is very close to saying that $x$ exists in order to perform $F$.
+However, she uses \[oq]because\[cq] more or less as meaning \[oq]explains\[cq]: 
 .QP
 .vs 12
 .ps 10
@@ -98,11 +98,11 @@ The way
 #
 Millikan 1984
 .]
-define functions they arise as
+defines functions, they arise as
 .QP
 .vs 12
 .ps 10
 the sorts of purposes that we ordinarily attribute to biological devices such as hearts and inherited behaviours are direct proper functions, granted that our guesses about the evolutionary histories of these devices are correct\[em]our guesses about their \[oq]reasons for survival.\[cq]
 .LP
-Millikan proposes a number of different types of proper functions including the generic Direct Proper Function and more narrow types like Invariant, Relational  and Stabilizing.
+Millikan proposes a number of different types of proper functions including the generic Direct Proper Function and more narrow types like Invariant, Relational and Stabilising.
 See Figure 1 for an overview.

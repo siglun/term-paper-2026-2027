@@ -48,7 +48,7 @@ arrow from 2017.7,70 to 2018.1,18
 .ps 10
 Figure 4.
 Search interest for \[oq]killer slug\[cq] (in UK),
-\[oq]dræber snegl\[cq] (in Denmark) and  \[oq]mördarsnigel\[cq] in Sweden.
+\[oq]dræbersnegle\[cq] (in Denmark) and \[oq]mördarsnigel\[cq] in Sweden.
 The Google Trends data were retrieved 2026-10-27,
 for the period 2004 to present,
 which Google Trends returns as monthly values depicted here.
@@ -63,7 +63,7 @@ bbc slug 2007
 .[
 Guardian 2024
 .]
-On the other hand, in 2018 it was a severe drought in Sweden.
+On the other hand, in 2018 there was a severe drought in Sweden.
 .[
 SMHI 2021
 .]
