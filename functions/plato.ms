@@ -51,7 +51,7 @@ one?
 .PP
 Teleological explanation seems natural to us humans.
 We do search for purpose.
-Teleology suits our need for distinguishing between animals whose purpose is to be eaten from animals that might eat us.
+Teleology suits our need to distinguishing between animals whose purpose is to be eaten from animals that might eat us.
 Even young children accept teleology.
 .[
 Deborah Kelemen 2000
@@ -62,7 +62,7 @@ Kodaj defense of teleological intuitions 2023
 .]
 .PP
 This essay is an attempt to study the three questions.
-My aim is to make likely that behind anything that seems to have a function there is a process that makes it so.
+My aim is to make plausible that behind anything that seems to have a function there is a process that makes it so.
 First I write about proper functions and how they relate to biology.
 Then I formally show that evolutionary stability is a sufficient condition for a function being locally the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
 I also briefly mention other mechanisms that can yield similar results.

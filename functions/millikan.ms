@@ -57,7 +57,7 @@ $expl$ such that $phi expl psi$ means that the fact that $phi$
 why $psi$.
 We also need the
 .I "ancestor of"
-relation $A(x,y)$ which means that individual $x$ is the ancestor of $y$.
+relation $A(y,x)$ which means that individual $y$ is the ancestor of $x$.
 Thus $F$ is a direct proper function of $x$
 .IP 1.
 if $x$ has property $C$, and

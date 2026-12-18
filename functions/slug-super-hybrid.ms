@@ -40,8 +40,8 @@ for instance in Switzerland,
 .[
 invading Arion pest slugs
 .]
-the selection pressure for the phrase \f[I]super snail\f[P] seems to have been weak.
-It appears in the corpus a couple of years, but then it disappears.
+the selection pressure for the phrase \f[I]super slug\f[P] seems to have been weak.
+It appears in the corpus for a couple of years, but then it disappears.
 The general public did not need another term for an even more murderous slug,
 killer slug was enough.
 In particular since you have to dissect the slug under a microscope to distinguish between the varieties, the hybrid and the original Spanish slug.

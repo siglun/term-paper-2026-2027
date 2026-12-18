@@ -20,9 +20,9 @@ The trend that the gardening public is searching more intensively during May\[en
 whereas here in Denmark and Sweden we wait until June\[en]July is significant.
 .PP
 It is possible to summarize the data for each year with a simple index.
-I call it the mean day of searches, $d bar$.
+I call it the mean search day, $d bar$.
 Let $I sub d$ be the search interest for a given day $d$, ($d = 1 ... 366$ allowing for leap years).
-Then the mean day\** of searches is
+Then the mean search day\** is
 .EQ C (5)
 d bar = { sum from d=1 to 366  d I sub d} over { sum from d=1 to 366 I sub d }
 .EN
@@ -44,7 +44,7 @@ The $d bar$ is high for years that the slug season is late.
 frame  invis ht 7 wid 9 left solid bot solid
 coord x 2003,2027 y 100,200
 label bot "Year" down 1
-label left "Mean day of searches ($d bar$)" left 1.2
+label left "Mean search day ($d bar$)" left 1.2
 
 # draw umeta solid color "lightblue"
 # draw meta solid color "black"
@@ -79,7 +79,7 @@ copy "data/mean-search-day-dk.tsv" thru {
 .QP
 .vs 12
 .ps 10
-Figure 6. Mean day of searches (see Equation 5).
+Figure 6. Mean search day (see Equation 5).
 The two Scandinavian countries exhibit similar graphs for
 \[oq]dræbersnegle\[cq] and \[oq]mördarsnigel\[cq] (Danish and Swedish),
 whereas the gardening people in the UK search for \[oq]killer slug\[cq] almost a month earlier.
@@ -92,7 +92,7 @@ frame  invis ht 7 wid 9 left solid bot solid
 size=7
 coord x 500, 700 y 140, 200
 
-label left "Mean day of searches ($d bar$)" left 1.2
+label left "Mean search day ($d bar$)" left 1.2
 label bot "Mean annual precipitation (mm)" down 1
 
 # Intercept	65.0941320177774
@@ -124,6 +124,7 @@ END
 Figure 7.
 Mean day of searches (see Equation 5),
 graphed against mean annual precipitation.
+Data for Sweden.
 The precipitation data was downloaded from World Bank Group's Climate Change Knowledge Portal.
 .[
 climatology  Precipitation
@@ -141,4 +142,4 @@ The use of words and language is a direct proper function,
 Millikan Language Thought 1984
 .]
 used by the gardening public.
-From personal experience I assure you that the gardening public has more time to search Google when it is raining than when it is nice and warm.
+

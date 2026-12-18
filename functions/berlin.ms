@@ -35,7 +35,6 @@ Russell  problems
 .]
 .FE
 Berlin continues
-.bp
 .QP
 .vs 12
 .ps 10
@@ -101,10 +100,10 @@ Nietzsche Gay Science
 .], GS §4)
 .LP
 The new ideas are aggressive,
-the old ones loose attraction when the land is exhausted,
+the old ones loose their attraction when the land is exhausted,
 according to Nietzsche.
 The plough must return,
-that is new or rejuvinated problems must come by.
+that is new or rejuvenated problems must come by.
 A mutation.
 .PP
 The production and publication of philosophical problems is more determined by academic prestige,
@@ -127,17 +126,10 @@ Nietzsche Gay Science
 i.e. the judgement of their taste and disgust: thus they put many under pressure, which gradually turns into a habit among even more and finally becomes a need of everyone.
 ..
 .LP
-So we have formulated a theory where we see philosophy as populated with philosophical problems behaving like memes.
+So we have formulated a balance theory where we think of philosophy as populated with philosophical problems behaving like memes.
 The number of philosophical problems in a philosophy seems to depend on the production which is driven by prestige and grants, adoption by attractiveness and novelty, loss caused by exhaustion.
-.ig
-
-.IP \[bu]
-They are adopted based on their attractiveness (Dawkins)
-.IP \[bu]
-and that they are new and fresh and aggressive (Nietzsche),
-.IP \[bu]
-and rejected because of their age (Nietzsche).
-.LP
-..
-We can always hope that our need to understand ourselves has some bearing on the the development of philosphy.
-.bp
+We can always hope that our need to understand ourselves has some bearing on the development of philosophy.
+The balance theory has no place for pipe dreams though.
+There is no Q3 for philosophy,
+and hence no purpose.
+ 

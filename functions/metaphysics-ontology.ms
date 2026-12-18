@@ -16,10 +16,10 @@ Millikan 1984
 .], p. 28)
 .PP
 Trial and error is an individual process,
-something we are engaged in throughout our lives from birth to death.
+something we are engaged in throughout our lives, from birth to death.
 It is one aspect of your continuous stream of perceptions and perhaps even consciousness.
 One theory that addresses this is the so-called free-energy principle,
-proposed by among others
+proposed by
 .[ 
 #
 friston 2009
@@ -88,7 +88,7 @@ The meaning of life is the fruit of our own efforts,
 but that purpose does not belong to metaphysics but to the philosophy of language or epistemology.
 .PP
 If we are to believe Amie L. Thomasson,
-then many ontological and metaphysical theories have passed their best-before dates.
+then many ontological and metaphysical theories have passed their use-by dates.
 Her arguments are that current ontologies are far too complex
 .[
 Thomasson easy

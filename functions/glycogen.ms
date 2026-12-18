@@ -2,7 +2,7 @@
 Slugs (like most other molluscs) have two-chambered hearts pumping a body fluid called \f[I]haemolymph\f[P].
 This liquid is just like blood, but haemoglobin is replaced by haemocyanin.
 The two proteins differ.
-Among other thing haemoglobin iron in the centre and haemocyanin has copper.
+Among other things because haemoglobin has iron in the centre and haemocyanin has copper.
 .[
 hemolymph mollusca
 .]

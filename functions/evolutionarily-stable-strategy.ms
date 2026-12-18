@@ -1,8 +1,8 @@
 .LP
 Biologists often claim that traits endow an organism with functions,
 and that the traits have been established and later been maintained through Natural Selection.
-In this section I demonstrate how an Evolutionarily Stable Strategy, an ESS,
-is a sufficient condition for a function to appear to be optimal under the given circumstances.
+In this section I demonstrate how an Evolutionarily Stable Strategy (ESS),
+is a sufficient condition for a function to be optimal under the given circumstances.
 First a definition:
 .QS
 .LP
@@ -65,16 +65,14 @@ Given that the mutant is rare ($M sub t $ is close to zero) and $delta x$ is rea
 R ( x * + delta x , N sub t , 0 ) = R (x * , N * , 0  ) + diff(R,x) delta x + 1 over 2 diff2(R, x) delta x sup 2 + ...
 .EN
 So, when the wild type population is stable and the mutant is unable to invade, this leads to
-.EQ I (4)
-left {
-lpile {
-{  R (x * , N * , 0  ) = 0 }
-above
+.EQ I (4a)
+  R (x * , N * , 0  ) = 0 
+.EN
+.EQ I (4b)
 {diff(R,x) = 0 }
-above
-{ diff2(R, x) < 0 }
-}
-right ""
+.EN
+.EQ I (4c)
+ diff2(R, x) < 0 
 .EN
 Equations (4) are necessary and sufficient conditions for
 $R$ to be at an extreme value with respect to $x = x *$ and because of the second derivative that value must be at a maximum as shown in Figure 2.
