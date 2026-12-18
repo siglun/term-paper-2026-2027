@@ -1,4 +1,6 @@
 .LP
+Thus far we have been discussing heritable traits,
+but the development of humankind has not been limited to that.
 The use of tools is often seen as typical for us.
 They are described by 
 .[ 
@@ -144,3 +146,6 @@ we threaten to make its work superficial and to invite a new rivalry with the wo
 Thomasson rethinking
 .], p. 104)
 .QE
+.LP
+Thomasson envisage that the solution to the problems for metaphysics is to let it turn its attention to what she calls conceptual engieneering.
+

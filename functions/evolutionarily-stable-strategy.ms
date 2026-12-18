@@ -74,11 +74,11 @@ So, when the wild type population is stable and the mutant is unable to invade, 
 .EQ I (4c)
  diff2(R, x) < 0 
 .EN
-Equations (4) are necessary and sufficient conditions for
-$R$ to be at an extreme value with respect to $x = x *$ and because of the second derivative that value must be at a maximum as shown in Figure 2.
+Equation (4a) tells us that the population is stable.
+Equations (4b\[en]c) are necessary and sufficient conditions for
+$R$ to be at a local extreme value with respect to $x = x *$ and because of the second derivative that value must be at a maximum as shown in Figure 2.
 When $delta x = 0$ the mutant is identical phenotypically with the wild type,
 and $R ( x *, N * , 0 ) = 0$.
 Hence we will see how evolutionary stability causes a function to be locally the best one.
 Obviously, $x$ is the device (Q1), the reproductive rate $R$ is acted upon by natural selection (Q2) such that $R$ is maximised (Q3) at equilibrium.
-Thus far we have been discussing heritable traits,
-but the development of humankind has not been limited to that.
+Living beings have no other purpose than this.

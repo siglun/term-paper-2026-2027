@@ -54,7 +54,7 @@ The cause is our need to understand ourselves (Q2) and
 the optimal philosophy is one that minimizes its internal contradictions (Q3).
 .PP
 I could not agree more with Berlin on the point Q2,
-that the aim of philosophy is to help us humans to understand ourselves.
+that the aim of philosophy should ideally be to help us humans to understand ourselves.
 However,
 to me it is obvious that we need all kinds of methods to study urgent problems for humankind,
 and philosophers cannot afford to let other disciplines monopolise any method.
@@ -67,8 +67,8 @@ Bourget Chalmers 2023
 .]
 The other side of the coin is the production rate.
 That is,
-the frequency with which philosophical problems are discussed and published.
-The size and composition of the corpus of philosophical problems is determined by the balance between the two forces production and adoption.
+the frequency with which problems of philosophy are, identified, published and  discussed.
+The size and composition of the corpus of problems of philosophy is determined by the balance between the forces production, adoption and exhaustion.
 .PP
 The adoption rate of individual philosophical problems behaves like memes sensu.
 .[ 
@@ -120,16 +120,12 @@ Through individuals\[em]powerful, influential, and without any sense of shame
 .[ (
 Nietzsche Gay Science
 .], GS §39)
-.ig
-\[em]who announce and tyrannically enforce their
-\f[I]hoc est ridiculum, hoc est absurdum\f[P],
-i.e. the judgement of their taste and disgust: thus they put many under pressure, which gradually turns into a habit among even more and finally becomes a need of everyone.
-..
 .LP
-So we have formulated a balance theory where we think of philosophy as populated with philosophical problems behaving like memes.
+So we have formulated a balance theory where we think of philosophy as populated with problems of philosophy behaving like memes.
 The number of philosophical problems in a philosophy seems to depend on the production which is driven by prestige and grants, adoption by attractiveness and novelty, loss caused by exhaustion.
+.PP
 We can always hope that our need to understand ourselves has some bearing on the development of philosophy.
 The balance theory has no place for pipe dreams though.
-There is no Q3 for philosophy,
-and hence no purpose.
+There is no answer for question Q3 for philosophy.
+Thus not really a purpose, just far too many problems of philosophy.
  
