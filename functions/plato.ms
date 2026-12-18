@@ -65,6 +65,6 @@ This essay is an attempt to study the three questions.
 My aim is to make plausible that behind anything that seems to have a function there is a process that makes it so.
 First I write about proper functions and how they relate to biology.
 Then I formally show that evolutionary stability is a sufficient condition for a function being locally the best possible solution (Q3) for a device (Q1) and that natural selection is the cause of that (Q2).
-I also briefly mention other mechanisms that can yield similar results.
+.\" I also briefly mention other mechanisms that can yield similar results.
 I then present a worked example of how biological processes in nature create changes in human language.
 Finally I offer some speculation on how philosophy itself can possibly evolve through selection processes.

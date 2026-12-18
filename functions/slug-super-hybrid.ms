@@ -45,6 +45,7 @@ It appears in the corpus for a couple of years, but then it disappears.
 The general public did not need another term for an even more murderous slug,
 killer slug was enough.
 In particular since you have to dissect the slug under a microscope to distinguish between the varieties, the hybrid and the original Spanish slug.
+DNA technology helps.
 Anyone can tell the difference between the black one native in Sweden and any of the murderous ones.
 Regardless of its hyperglycemic response.
 Natural selection did not favour the phrase \f[I]super snail\f[P], only the actual biological hybrid.
