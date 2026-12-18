@@ -128,3 +128,19 @@ which is the functional approach strengthened with conceptual engineering.
 .[ (
 Thomasson Rethinking
 .], p. 103\[en]131)
+Rethinking does not come for free.
+Thomasson writes.
+.QS
+.LP
+.vs 12
+.ps 10
+So, we seem left in something of a dilemma.
+If we think of metaphysics as aiming to discover “ultimate reality,”
+we end up with a rivalry with the natural sciences,
+epistemological mysteries, and skepticism.
+But if we think of it as investigating the structure or workings of our language or concepts,
+we threaten to make its work superficial and to invite a new rivalry with the work of linguistics, psychology, and cognitive science.
+.[ (
+Thomasson rethinking
+.], p. 104)
+.QE
