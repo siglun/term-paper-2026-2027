@@ -38,11 +38,6 @@ Denmark and Sweden are following each other,
 because of the climates.
 UK searches peaks earlier in Figure 5, and consequently $d bar$ for each year lies below the Scandinavian.
 The $d bar$ is high for years that the slug season is late.
-.PP
-Rain favours both plants and slugs.
-In Figure 7 I plot $d bar$ against mean annual precipitation.
-There is strong correlation between the two,
-I tried correlating $d bar$ agains mean annyual temperature but there was no significance.
 .KF
 .G1
 .ps 10
@@ -137,9 +132,13 @@ climatology  Precipitation
 .KE
 .PP
 Precipitation is directly influencing the survival and reproduction of slugs.
+It favours plants as well.
+In Figure 7 I plot $d bar$ against mean annual precipitation.
+There is strong correlation between the two,
+I tried correlating $d bar$ agains mean annyual temperature but there was no significance.
 The use of words and language is a direct proper function,
 .[
 Millikan Language Thought 1984
 .]
 used by the gardening public.
-It has not escaped my attention that the gardening public has more time to search Google when it is raining.
+From personal experience I ensure you that the gardening public has more time to search Google when it is raining, than when it is nice and warm.
