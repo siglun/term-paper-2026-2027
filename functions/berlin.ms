@@ -35,6 +35,7 @@ Russell  problems
 .]
 .FE
 Berlin continues
+.bp
 .QP
 .vs 12
 .ps 10
@@ -97,13 +98,14 @@ But eventually all land is exploited,
 and the ploughshare of evil must come again and again.
 .[ (
 Nietzsche Gay Science
-.], GS \[sc]4)
+.], GS §4)
 .LP
 The new ideas are aggressive,
-the old ones might have mutated to become more benevolent,
+the old ones loose attraction when the land is exhausted,
 according to Nietzsche.
-I am not sure he is right,
-but who is attracted to old ideas?
+The plough must return,
+that is new or rejuvinated problems must come by.
+A mutation.
 .PP
 The production and publication of philosophical problems is more determined by academic prestige,
 what is likely to yield a grant or tenure or both.
@@ -118,7 +120,7 @@ How does common taste change?
 Through individuals\[em]powerful, influential, and without any sense of shame
 .[ (
 Nietzsche Gay Science
-.], GS \[sc]39)
+.], GS §39)
 .ig
 \[em]who announce and tyrannically enforce their
 \f[I]hoc est ridiculum, hoc est absurdum\f[P],
@@ -126,7 +128,9 @@ i.e. the judgement of their taste and disgust: thus they put many under pressure
 ..
 .LP
 So we have formulated a theory where we see philosophy as populated with philosophical problems behaving like memes.
-The number of philosophical problems in a philosophy seems to depend on
+The number of philosophical problems in a philosophy seems to depend on the production which is driven by prestige and grants, adoption by attractiveness and novelty, loss by caused by exhaustion.
+.ig
+
 .IP \[bu]
 They are adopted based on their attractiveness (Dawkins)
 .IP \[bu]
@@ -134,4 +138,6 @@ and that they are new and fresh and aggressive (Nietzsche),
 .IP \[bu]
 and rejected because of their age (Nietzsche).
 .LP
-We can always hope that the need to understand ourselves has some bearing on the problem, but who knows.
+..
+We can always hope that our need to understand ourselves has some bearing on the the development of philosphy.
+.bp

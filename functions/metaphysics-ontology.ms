@@ -29,11 +29,11 @@ In brief it builds upon the obvious fact that each living being can be in a fini
 If we stay in that set we are typically subject to very few surprises.
 Through the perception stream, a being forms a set of beliefs about the world, a model of reality.
 The beliefs are used to settle on which actions it can perform at any given time.
-The theory claims that this is arrived at through an optimisation process where the free-energy is minimized.
+This model claims that this is arrived at through an optimisation process where the free-energy is minimized.
 .QP
 .vs 12
 .ps 10
-We have inherited via evolution a free energy minimizing basin [\f[I]sic!\f[P]] model selection process which can be read as natural selection or the other way around.
+We have inherited via evolution a free energy minimizing basin [\f[I]sic\f[P]] model selection process which can be read as natural selection or the other way around.
 You can read natural selection as nature's way of doing basin model selection.\**
 .FS
 At 1:20:05 in the video by.
@@ -42,6 +42,7 @@ At 1:20:05 in the video by.
 Solms Friston 2026
 .]
 It is Friston that is talking in the quotation.
+He says \[oq]basin\[cq]; the established term is \[oq]Bayesian model selection\[cq].
 .FE
 .LP
 Apart from functions and purposes appearing in natural processes,

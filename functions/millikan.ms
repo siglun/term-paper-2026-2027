@@ -62,7 +62,7 @@ Thus $F$ is a direct proper function of $x$
 .IP 1.
 if $x$ has property $C$, and
 .IP 2.
-if there exists $x$ which is an ancestor of $y$, and
+if there exists $x$ which has a descendant $y$, and
 .IP 3.
 $y$ has property $C$.
 This fact explains why $y$ performs function $F$.

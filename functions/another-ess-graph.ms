@@ -15,7 +15,7 @@ FCURVE: spline from CORNERS.sw to CORNERS.n + (0, CORNERS.ht/3) to CORNERS.se
 .vs 12
 .ps 10
 Figure 2.
-An illustration of why an evolutionarily stable strategy or trait or property.
+An illustration of why an evolutionarily stable strategy or trait or property is locally best.
 See the main text for discussion.
 .sp
 .KE
